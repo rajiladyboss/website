@@ -1290,6 +1290,17 @@
   .mds-hx-bottom { position: relative; z-index: 2; margin-top: -64px; }
 }
 
+/* phones/tablets: centred hero copy, just the two buttons (tags hidden) */
+@media (max-width: 991.98px) {
+  .mds-hx-bottom { align-items: center; text-align: center; }
+  .mds-hx-eyebrow { align-self: center; }
+  .mds-hx-copy h1 { text-align: center; }
+  .mds-hx-side p { max-width: 36ch; margin-left: auto; margin-right: auto; text-align: center; }
+  .mds-hx-actions { flex-direction: column; align-items: center; gap: 12px; width: 100%; }
+  .mds-hx-actions .mds-hx-btn { width: min(100%, 290px); justify-content: center; }
+  .mds-hx-side .mds-hx-tags { display: none; }
+}
+
 /* ---------- Video testimonials (Wistia, js/mds-video.js) ---------------------- */
 .mds-vt-grid {
   display: grid;
