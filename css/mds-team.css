@@ -1,0 +1,184 @@
+/* MDS team section (.mds-tmx) - shared by index.html and page-about.html */
+.mds-tmx {
+  --h-violet-900: #2B0042;
+  --h-gold: #F9D402;
+}
+/* ---------- Team ("Meet the people behind Manidhi") -------------------------- */
+.mds-tmx {
+  position: relative;
+  overflow: hidden;
+  padding: 120px 0 130px;
+  color: #fff;
+  background:
+    radial-gradient(50% 60% at 15% 0%, rgba(232, 69, 156, 0.16) 0%, rgba(232, 69, 156, 0) 70%),
+    #16001F;
+}
+.mds-tmx > .container { padding-top: 0; padding-bottom: 0; }
+.mds-tmx-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px 60px;
+  margin-bottom: 70px;
+}
+.mds-tmx-eyebrow {
+  display: inline-block;
+  margin-bottom: 18px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--h-gold);
+}
+.mds-tmx-head h2 {
+  margin: 0;
+  font-size: clamp(40px, 5.2vw, 76px);
+  line-height: 1.02;
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  color: #fff;
+}
+.mds-tmx-intro { max-width: 380px; padding-bottom: 8px; }
+.mds-tmx-intro p { margin: 0 0 18px; font-size: 18px; line-height: 1.55; color: rgba(255, 255, 255, 0.72); }
+.mds-tmx-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #fff !important;
+  text-decoration: none !important;
+  border-bottom: 1.5px solid var(--h-gold);
+  padding-bottom: 3px;
+  transition: gap 0.25s ease, color 0.25s ease;
+}
+.mds-tmx-more:hover { gap: 14px; color: var(--h-gold) !important; }
+
+.mds-tmx-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+  align-items: start;
+}
+.mds-tmx-card {
+  padding: 8px 8px 0;
+  background: #1F0A2B;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 6px;
+  transition: transform 0.4s cubic-bezier(.2,.7,.2,1), border-color 0.3s ease, box-shadow 0.4s ease;
+}
+/* staggered row, like the reference */
+.mds-tmx-card:nth-child(odd) { margin-top: 36px; }
+.mds-tmx-photo {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 4 / 4.4;
+  border-radius: 3px;
+  background: url("../images/mds/team-streaks.webp") left top / cover no-repeat, #2B0042;
+}
+.mds-tmx-photo::after {               /* fade the bottom into the card */
+  content: "";
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 32%;
+  background: linear-gradient(180deg, rgba(31, 10, 43, 0) 0%, #1F0A2B 92%);
+  pointer-events: none;
+}
+.mds-tmx-photo img {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 92%;
+  height: auto;
+  max-width: none;
+  transform: translateX(-50%);
+  filter: grayscale(1) contrast(1.12) brightness(0.98);
+  transition: filter 0.5s ease, transform 0.6s cubic-bezier(.2,.7,.2,1);
+}
+.mds-tmx-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 14px;
+  padding: 16px 12px 22px;
+}
+.mds-tmx-meta h3 {
+  margin: 0 0 4px;
+  font-size: 20px;
+  line-height: 1.25;
+  font-weight: 600;
+  color: #fff;
+}
+.mds-tmx-meta p { margin: 0; font-size: 15px; line-height: 1.4; color: rgba(255, 255, 255, 0.6); }
+.mds-tmx-link {
+  flex: 0 0 34px;
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  font-size: 15px;
+  color: #fff !important;
+  border: 1.5px solid rgba(255, 255, 255, 0.5);
+  text-decoration: none !important;
+  transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+}
+.mds-tmx-link:hover { background: var(--h-gold); border-color: var(--h-gold); color: var(--h-violet-900) !important; }
+
+.mds-tmx-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(232, 69, 156, 0.45);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.35);
+}
+.mds-tmx-card:hover .mds-tmx-photo img {
+  filter: grayscale(0) contrast(1.02);
+  transform: translateX(-50%) scale(1.03);
+}
+
+@media (max-width: 1199.98px) {
+  .mds-tmx-meta h3 { font-size: 18px; }
+  .mds-tmx-meta p { font-size: 14px; }
+}
+@media (max-width: 991.98px) {
+  .mds-tmx { padding: 90px 0 100px; }
+  .mds-tmx-head { flex-direction: column; align-items: flex-start; margin-bottom: 44px; }
+  .mds-tmx-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .mds-tmx-card:nth-child(odd) { margin-top: 0; }
+  .mds-tmx-card:nth-child(even) { margin-top: 28px; }
+}
+@media (max-width: 575.98px) {
+  .mds-tmx-grid { gap: 12px; }
+  .mds-tmx-meta { padding: 12px 6px 16px; flex-direction: column; align-items: flex-start; }
+  .mds-tmx-meta h3 { font-size: 16px; }
+  .mds-tmx-meta p { font-size: 13px; }
+  .mds-tmx-link { width: 30px; height: 30px; flex-basis: 30px; font-size: 13px; }
+}
+.mds-tmx-photo img[src*="team-cut-barani"] { width: 84%; }
+
+/* four team members on wide screens: slightly tighter meta */
+@media (min-width: 1200px) {
+  .mds-tmx-meta h3 { font-size: 19px; }
+}
+@media (max-width: 575.98px) {
+  .mds-tmx { padding: 72px 0 80px; }
+}
+
+/* five team members */
+@media (min-width: 1200px) {
+  .mds-tmx-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 18px; }
+  .mds-tmx-meta { padding: 14px 10px 20px; }
+  .mds-tmx-meta h3 { font-size: 17px; }
+  .mds-tmx-meta p { font-size: 13.5px; }
+}
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .mds-tmx-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .mds-tmx-card:nth-child(n) { margin-top: 0; }
+}
+/* odd one out on 2-column layouts: centre the last card */
+@media (max-width: 991.98px) {
+  .mds-tmx-card:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 8px); }
+}
+@media (max-width: 575.98px) {
+  .mds-tmx-card:last-child:nth-child(odd) { width: calc(50% - 6px); }
+}

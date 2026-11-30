@@ -1,0 +1,2 @@
+# Custom 404 page (Apache hosting). Harmless on other servers.
+ErrorDocument 404 /page-404.html
