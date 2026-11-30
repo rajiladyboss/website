@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="560" viewBox="0 0 800 560" role="img" aria-label="Photo coming soon">
+  <rect width="800" height="560" fill="#F7F2F9"/>
+  <rect x="1" y="1" width="798" height="558" fill="none" stroke="#E7DDEC" stroke-width="2"/>
+  <g transform="translate(400 250)" fill="none" stroke="#3A0057" stroke-width="10" stroke-linejoin="round">
+    <rect x="-70" y="-48" width="140" height="100" rx="14"/>
+    <circle cx="0" cy="2" r="28"/>
+    <path d="M-30 -48 l12 -20 h36 l12 20"/>
+  </g>
+  <text x="400" y="360" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="26" font-weight="600" fill="#200F23">Photo coming soon</text>
+</svg>
