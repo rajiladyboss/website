@@ -21,37 +21,8 @@
 }
 
 /* ---------- Section headings ---------------------------------------------- */
-.mds-home .ks-section-subtitle {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 7px 16px 7px 12px;
-  margin-bottom: 18px;
-  border-radius: 100px;
-  font-size: 13px;
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  color: var(--h-violet);
-  background: var(--h-tint);
-  border: 1px solid var(--h-line);
-}
-.mds-home .ks-section-subtitle i {
-  color: var(--h-pink) !important;
-  font-style: normal;
-  font-weight: 700;
-}
-.mds-home .ks-section-subtitle.style-2,
-.mds-home .ks-section-subtitle.text-white {
-  color: #fff;
-  background: rgba(255, 255, 255, 0.08);
-  border-color: rgba(255, 255, 255, 0.18);
-  -webkit-backdrop-filter: blur(6px);
-          backdrop-filter: blur(6px);
-}
-.mds-home .ks-section-subtitle.style-2 i,
-.mds-home .ks-section-subtitle.text-white i {
-  color: var(--h-gold) !important;
-}
+/* eyebrow labels (.ks-section-subtitle etc.) share one site-wide style: see the
+   "Eyebrow labels" block at the end of css/mds-custom.css */
 .mds-home .ks-section-title {
   font-size: clamp(34px, 3.6vw, 54px);
   line-height: 1.12;
@@ -1322,9 +1293,20 @@
   box-shadow: 0 24px 50px rgba(58, 0, 87, 0.18);
   transform: translateZ(0);
 }
-.mds-vt-frame wistia-player { display: block; width: 100%; }
+/* The frame owns the size (fixed 9:16); the player just fills it. Wistia can
+   resize itself while loading or on scroll/resize without moving the layout,
+   which kept ScrollSmoother's page height in sync (no stretch/jump). */
+.mds-vt-frame { aspect-ratio: 9 / 16; }
+.mds-vt-frame wistia-player {
+  position: absolute !important;
+  inset: 0;
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+  max-height: none !important;
+  padding: 0 !important;
+}
 .mds-vt-frame wistia-player:not(:defined) {
-  padding-top: 177.78%;
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -1417,3 +1399,175 @@
 }
 /* homepage blog: same cards as blog.html (css/mds-blog.css) */
 .mds-home-bx { background: transparent; }
+
+/* ---------- Recognition (homepage): featured award + stacked list ---------- */
+.mds-home .mds-rec { position: relative; padding: 110px 0 110px; background: var(--h-tint); overflow: hidden; }
+.mds-home .mds-rec::before {           /* soft brand glow behind the feature card */
+  content: ""; position: absolute; width: 620px; height: 620px; left: -180px; bottom: -260px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(232, 69, 156, .16), rgba(232, 69, 156, 0) 70%); pointer-events: none;
+}
+.mds-rec .container { position: relative; }
+/* .mds-rec-eyebrow: shared eyebrow style in mds-custom.css */
+.mds-rec-intro { max-width: 340px; }
+.mds-rec-intro p { margin-top: 0; }
+.mds-rec-more { display: inline-flex; align-items: center; gap: 8px; margin-top: 14px; font-weight: 700; color: var(--h-violet) !important; }
+.mds-rec-more i { transition: transform .25s ease; }
+.mds-rec-more:hover i { transform: translateX(4px); }
+
+.mds-rec-bento { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 26px; align-items: stretch; }
+
+/* featured award */
+.mds-rec-feature {
+  position: relative; margin: 0; min-height: 620px; border-radius: 28px; overflow: hidden;
+  background: var(--h-violet-900); box-shadow: var(--h-shadow-lg); transform: translateZ(0);
+}
+.mds-rec-feature img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 45% 30%; transition: transform .8s cubic-bezier(.2, .7, .2, 1); }
+.mds-rec-feature:hover img { transform: scale(1.04); }
+.mds-rec-feature::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(180deg, rgba(43, 0, 66, .05) 0%, rgba(43, 0, 66, 0) 40%, rgba(43, 0, 66, .7) 72%, rgba(30, 0, 50, .96) 100%);
+}
+.mds-rec-badge {
+  position: absolute; top: 22px; left: 22px; z-index: 1; display: inline-flex; align-items: center; gap: 8px;
+  padding: 8px 14px; border-radius: 999px; font-size: 13px; font-weight: 700; letter-spacing: .04em;
+  color: var(--h-violet-900); background: var(--h-gold); box-shadow: 0 10px 24px rgba(249, 212, 2, .35);
+}
+.mds-rec-feature figcaption { position: absolute; left: 0; right: 0; bottom: 0; z-index: 1; padding: 32px 34px 34px; color: #fff; }
+.mds-rec-kicker { display: block; margin-bottom: 8px; font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #FF8AD4; }
+.mds-rec-feature strong { display: block; color: #fff; font-size: clamp(30px, 3.4vw, 48px); line-height: 1.04; font-weight: 800; letter-spacing: -.025em; }
+.mds-rec-where { display: inline-flex; align-items: center; gap: 8px; margin-top: 14px; font-size: 15px; color: rgba(255, 255, 255, .8); }
+.mds-rec-where i { color: var(--h-gold); }
+
+/* stacked list */
+.mds-rec-list { display: flex; flex-direction: column; gap: 16px; margin: 0; padding: 0; list-style: none; }
+.mds-rec-item {
+  position: relative; flex: 1; display: flex; align-items: stretch; gap: 22px; padding: 12px 54px 12px 12px;
+  border: 1px solid var(--h-line); border-radius: 22px; background: #fff;
+  box-shadow: 0 12px 30px rgba(58, 0, 87, .06);
+  transition: transform .35s cubic-bezier(.2, .7, .2, 1), box-shadow .35s ease, border-color .35s ease;
+}
+.mds-rec-item:hover { transform: translateX(6px); border-color: rgba(232, 69, 156, .35); box-shadow: 0 18px 40px rgba(58, 0, 87, .12); }
+/* big photos: nearly half the card, full card height */
+.mds-rec-item img { flex: 0 0 46%; width: 46%; max-width: 280px; height: auto; min-height: 168px; align-self: stretch; border-radius: 16px; object-fit: cover; }
+.mds-rec-item div { display: flex; flex-direction: column; justify-content: center; gap: 4px; min-width: 0; padding: 6px 0; }
+.mds-rec-year { align-self: flex-start; margin-bottom: 4px; padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 800; letter-spacing: .06em; color: #C2185B; background: var(--h-pink-soft); }
+.mds-rec-item strong { color: var(--h-ink); font-size: 20px; line-height: 1.2; font-weight: 700; letter-spacing: -.01em; }
+.mds-rec-item div > span:last-child { font-size: 15px; line-height: 1.45; color: var(--h-body); }
+.mds-rec-ico {
+  position: absolute; top: 16px; right: 16px; width: 34px; height: 34px; display: flex; align-items: center; justify-content: center;
+  border-radius: 50%; font-size: 15px; color: var(--h-violet); background: var(--h-tint);
+}
+
+@media (max-width: 1199.98px) {
+  .mds-rec-item img { flex-basis: 42%; width: 42%; min-height: 150px; }
+  .mds-rec-item strong { font-size: 18px; }
+}
+@media (max-width: 991.98px) {
+  .mds-home .mds-rec { padding: 80px 0; }
+  .mds-rec-bento { grid-template-columns: 1fr; gap: 18px; }
+  .mds-rec-feature { min-height: 0; aspect-ratio: 4 / 5; max-height: 560px; }
+  .mds-rec-feature figcaption { padding: 24px 22px 26px; }
+}
+@media (max-width: 575.98px) {
+  .mds-rec-item { gap: 14px; padding: 12px 46px 12px 12px; border-radius: 18px; }
+  .mds-rec-item img { flex-basis: 40%; width: 40%; min-height: 120px; border-radius: 12px; }
+  .mds-rec-item strong { font-size: 16px; }
+  .mds-rec-item div > span:last-child { font-size: 13.5px; }
+  .mds-rec-ico { top: 12px; right: 12px; width: 28px; height: 28px; font-size: 13px; }
+}
+
+/* video testimonials: client name + role under each video */
+.mds-vt-who { display: flex; flex-direction: column; min-width: 0; line-height: 1.25; }
+.mds-vt-who b { font-size: 15px; font-weight: 700; color: var(--h-ink); }
+.mds-vt-who small { font-size: 13px; font-weight: 500; color: #7A6B85; }
+
+/* ---------- Client logo marquee (under the hero; logos in images/clients) ---------- */
+.mds-home .mds-clients { padding: 56px 0 50px; background: #fff; }
+.mds-clients-inner { display: flex; align-items: center; gap: 40px; }
+.mds-clients-label {
+  flex: 0 0 210px; margin: 0; font-size: 18px; line-height: 1.35; font-weight: 500; letter-spacing: -.01em; color: var(--h-body);
+}
+.mds-clients-label b { display: block; font-size: 26px; font-weight: 800; color: var(--h-ink); }
+.mds-clients-viewport {
+  flex: 1 1 auto; min-width: 0; overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 8%, #000 92%, transparent 100%);
+          mask-image: linear-gradient(90deg, transparent 0, #000 8%, #000 92%, transparent 100%);
+}
+.mds-clients-track { display: flex; width: max-content; }
+.mds-clients-group { display: flex; align-items: center; gap: 18px; margin: 0; padding: 6px 18px 6px 0; list-style: none; }
+.mds-clients-group li {
+  flex: 0 0 auto; height: 88px; padding: 14px 26px; display: flex; align-items: center; justify-content: center;
+  border: 1px solid var(--h-line); border-radius: 18px; background: #fff;
+  box-shadow: 0 10px 26px rgba(58, 0, 87, .06);
+  transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+}
+.mds-clients-group li:hover { transform: translateY(-3px); border-color: rgba(232, 69, 156, .35); box-shadow: 0 16px 34px rgba(58, 0, 87, .12); }
+.mds-clients-group img { display: block; width: auto; height: auto; max-height: 58px; max-width: 170px; }
+@media (prefers-reduced-motion: no-preference) {
+  .mds-clients-track { animation: mdsClients 32s linear infinite; }
+  .mds-clients-viewport:hover .mds-clients-track { animation-play-state: paused; }
+}
+@keyframes mdsClients { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) {
+  .mds-clients-viewport { overflow-x: auto; }
+  .mds-clients-group[aria-hidden="true"], .mds-clients-group li[aria-hidden="true"] { display: none; }
+}
+@media (max-width: 991.98px) {
+  .mds-home .mds-clients { padding: 40px 0 36px; }
+  .mds-clients-inner { flex-direction: column; align-items: stretch; gap: 18px; }
+  .mds-clients-label { flex: none; text-align: center; font-size: 15px; }
+  .mds-clients-label b { display: inline; font-size: 15px; }
+  .mds-clients-group li { height: 72px; padding: 10px 18px; border-radius: 14px; }
+  .mds-clients-group img { max-height: 46px; max-width: 130px; }
+}
+
+/* ---------- Google reviews (Trustindex widget, under the video testimonials) ---------- */
+.mds-greviews { margin-top: 80px; }
+.mds-greviews-title {
+  margin: 0 0 24px;
+  text-align: center;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--h-ink);
+}
+@media (max-width: 991.98px) { .mds-greviews { margin-top: 56px; } .mds-greviews-title { font-size: 22px; } }
+
+/* ---------- See our work (headline case-study result) ---------- */
+.mds-home .mds-work { padding: 110px 0 0; background: #fff; }
+.mds-work-intro p { margin: 10px 0 0; max-width: 340px; font-size: 17px; line-height: 1.6; color: #6E6178; }
+.mds-work-card {
+  position: relative; display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 40px; align-items: center;
+  padding: 48px; border-radius: 28px; overflow: hidden; text-decoration: none !important;
+  background: radial-gradient(120% 140% at 100% 0%, #6B1F8A 0%, #3A0057 45%, #2B0042 100%);
+  box-shadow: var(--h-shadow-lg);
+  transition: transform .4s cubic-bezier(.2, .7, .2, 1), box-shadow .4s ease;
+}
+.mds-work-card:hover { transform: translateY(-6px); box-shadow: 0 40px 90px rgba(58, 0, 87, .28); }
+.mds-work-tag {
+  display: inline-flex; align-items: center; gap: 8px; margin-bottom: 18px; padding: 7px 14px; border-radius: 999px;
+  font-size: 13px; font-weight: 700; letter-spacing: .04em; color: var(--h-violet-900); background: var(--h-gold);
+}
+.mds-work-copy h3 { margin: 0 0 14px; color: #fff; font-size: clamp(30px, 3.4vw, 48px); line-height: 1.06; font-weight: 800; letter-spacing: -.025em; }
+.mds-work-copy p { margin: 0; max-width: 46ch; font-size: 17px; line-height: 1.6; color: rgba(255, 255, 255, .78); }
+.mds-work-btn {
+  display: inline-flex; align-items: center; gap: 8px; margin-top: 26px; padding: 13px 22px; border-radius: 999px;
+  font-size: 15px; font-weight: 700; color: var(--h-violet-900); background: #fff; transition: gap .25s ease;
+}
+.mds-work-card:hover .mds-work-btn { gap: 12px; }
+.mds-work-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 0; padding: 0; list-style: none; }
+.mds-work-stats li {
+  display: flex; flex-direction: column; gap: 6px; padding: 24px 22px; border-radius: 20px;
+  background: rgba(255, 255, 255, .07); border: 1px solid rgba(255, 255, 255, .14);
+}
+.mds-work-stats strong { color: #fff; font-size: clamp(24px, 2.4vw, 34px); line-height: 1.05; font-weight: 800; letter-spacing: -.02em; }
+.mds-work-stats span { font-size: 14px; color: rgba(255, 255, 255, .7); }
+/* all four numbers share one colour (white) */
+@media (max-width: 991.98px) {
+  .mds-home .mds-work { padding-top: 80px; }
+  .mds-work-head { flex-direction: column; }
+  .mds-work-card { grid-template-columns: 1fr; gap: 28px; padding: 32px 24px; border-radius: 22px; }
+}
+@media (max-width: 575.98px) {
+  .mds-work-stats li { padding: 18px 16px; border-radius: 16px; }
+}

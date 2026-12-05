@@ -83,6 +83,20 @@
   var SPARK = '<path d="M16 6.5c.55 4.2 2.8 6.45 7 7-4.2.55-6.45 2.8-7 7-.55-4.2-2.8-6.45-7-7 4.2-.55 6.45-2.8 7-7z" fill="currentColor"/>' +
               '<path d="M23.5 19.5c.22 1.7 1.13 2.6 2.8 2.8-1.67.22-2.58 1.13-2.8 2.8-.22-1.67-1.13-2.58-2.8-2.8 1.67-.2 2.58-1.1 2.8-2.8z" fill="currentColor" opacity=".75"/>';
   var ICON_MARK = '<svg viewBox="6 5.5 21.5 21.5" width="100%" height="100%" aria-hidden="true" focusable="false">' + SPARK + '</svg>';
+  // friendly AI robot (header avatar + teaser) – brand colours, no external image
+  function robot(id) {
+    return '<svg viewBox="0 0 48 48" width="100%" height="100%" aria-hidden="true" focusable="false">' +
+      '<defs><linearGradient id="' + id + 'h" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E6D6F3"/></linearGradient>' +
+      '<radialGradient id="' + id + 'e"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".45" stop-color="#7DF4FF"/><stop offset="1" stop-color="#22C8E6"/></radialGradient></defs>' +
+      '<line x1="24" y1="10" x2="24" y2="5.2" stroke="#F9D402" stroke-width="2" stroke-linecap="round"/>' +
+      '<circle class="mds-bot-robot-tip" cx="24" cy="4.4" r="2.7" fill="#F9D402"/>' +
+      '<rect x="5.5" y="20" width="4.5" height="10" rx="2.25" fill="#FF7AD0"/><rect x="38" y="20" width="4.5" height="10" rx="2.25" fill="#FF7AD0"/>' +
+      '<rect x="9" y="10" width="30" height="29" rx="10" fill="url(#' + id + 'h)"/>' +
+      '<rect x="12.5" y="16.5" width="23" height="13.5" rx="6.75" fill="#2B0042"/>' +
+      '<g class="mds-bot-robot-eyes"><circle cx="19.2" cy="23.2" r="2.9" fill="url(#' + id + 'e)"/><circle cx="28.8" cy="23.2" r="2.9" fill="url(#' + id + 'e)"/></g>' +
+      '<path d="M20.2 33.6c2.4 1.9 5.2 1.9 7.6 0" fill="none" stroke="#C2185B" stroke-width="1.9" stroke-linecap="round"/>' +
+      '</svg>';
+  }
   var ICON_LAUNCH = '<svg viewBox="0 0 32 32" width="30" height="30" fill="none" aria-hidden="true" focusable="false">' +
     '<path d="M16 4.5C9.6 4.5 4.5 9.2 4.5 15c0 3.1 1.45 5.85 3.8 7.8l-.9 4.7 5-2.45c1.12.3 2.33.45 3.6.45 6.4 0 11.5-4.7 11.5-10.5S22.4 4.5 16 4.5z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>' +
     '<path class="mds-bot-spark" d="M16 9.3c.42 3.15 2.1 4.83 5.25 5.25-3.15.42-4.83 2.1-5.25 5.25-.42-3.15-2.1-4.83-5.25-5.25 3.15-.42 4.83-2.1 5.25-5.25z"/></svg>';
@@ -94,10 +108,10 @@
     root = el("div", "mds-bot");
     root.innerHTML =
       '<div class="mds-bot-teaser" hidden><button type="button" class="mds-bot-teaser-close" aria-label="Dismiss">&times;</button>' +
-      '<p><span class="mds-bot-teaser-mark" aria-hidden="true">' + ICON_MARK + '</span><span>Not sure which service you need? I can help in under a minute.</span></p></div>' +
+      '<p><span class="mds-bot-teaser-mark mds-bot-robot" aria-hidden="true">' + robot("mdsrbt") + '</span><span>Not sure which service you need? I can help in under a minute.</span></p></div>' +
       '<section class="mds-bot-panel" role="dialog" aria-modal="false" aria-labelledby="mds-bot-title" hidden>' +
         '<header class="mds-bot-head">' +
-          '<span class="mds-bot-avatar" aria-hidden="true">' + ICON_MARK + '</span>' +
+          '<span class="mds-bot-avatar mds-bot-robot" aria-hidden="true">' + robot("mdsrbh") + '</span>' +
           '<div><h2 id="mds-bot-title">Growth Assistant</h2><p><span class="mds-bot-dot" aria-hidden="true"></span>Online &middot; replies in a few hours</p></div>' +
           '<button type="button" class="mds-bot-restart" aria-label="Start over" title="Start over"><i class="fal fa-redo" aria-hidden="true"></i></button>' +
           '<button type="button" class="mds-bot-close" aria-label="Close chat"><i class="fal fa-times" aria-hidden="true"></i></button>' +

@@ -33,7 +33,7 @@
 <!-- Stylesheets -->
 <link href="css/bootstrap.min.css" rel="stylesheet">
 <link href="css/style.css" rel="stylesheet">
-<link href="css/mds-custom.css?v=20261130k" rel="stylesheet">
+<link href="css/mds-custom.css?v=20261205g" rel="stylesheet">
 
 <!-- Favicon -->
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -63,6 +63,14 @@
   fbq('track', 'PageView');
 </script>
 -->
+<!-- Microsoft Clarity (heatmaps + session recordings), project zo4dovhxih -->
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zo4dovhxih");
+</script>
 </head>
 
 <body>
@@ -77,6 +85,7 @@
       <div class="mds-pre-bar"><i></i></div>
     </div>
   </div>
+  <script>try{if(sessionStorage.getItem("mdsPre"))document.querySelector(".mds-pre").remove();sessionStorage.setItem("mdsPre","1")}catch(e){}</script>
 
   <!-- Main Header-->
   <header class="main-header header-style-eight inner-page">
@@ -94,13 +103,7 @@
             <nav class="nav main-menu" aria-label="Main">
               <ul class="navigation ms-auto">
                 <li><a href="index.html">Home</a></li>
-                <li class="dropdown"><a href="page-about.html">About</a>
-                  <ul>
-                    <li><a href="page-about.html">About Us</a></li>
-                    <li><a href="page-faq.html">FAQ</a></li>
-                    <li><a href="page-careers.html">Careers</a></li>
-                  </ul>
-                </li>
+                <li><a href="page-about.html">About</a></li>
                 <li class="dropdown current"><a href="page-services.html">Services</a>
                   <ul>
                     <li><a href="page-services.html">All Services</a></li>
@@ -114,6 +117,7 @@
                 </li>
                 <li><a href="page-industries.html">Industries</a></li>
                 <li><a href="blog.html">Blog</a></li>
+                <li><a href="page-careers.html">Careers</a></li>
                 <li><a href="page-contact.html">Contact</a></li>
               </ul>
             </nav>
@@ -126,7 +130,7 @@
               <a class="ks-btn-black yellow-bg mds-header-cta" href="page-quote.html">
                 <span>
                   <span class="text-1">Book a Consultation</span>
-                  <span class="text-2">Book a Consultation</span>
+                  <span class="text-2" data-label="Book a Consultation" aria-hidden="true"></span>
                 </span>
                 <i>
                   <svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10.0035 3.90804L1.41153 12.5L0 11.0885L8.59097 2.49651H1.01922V0.5H12V11.4808H10.0035V3.90804Z" fill="currentColor"></path></svg>
@@ -355,7 +359,7 @@
             <h2>Let's talk about your goals</h2>
             <p>Not sure which service fits? Tell us about your business and we'll recommend practical next steps.</p>
             <div class="mds-hero-actions">
-              <a class="ks-btn-black yellow-bg" href="page-quote.html"><span><span class="text-1">Book a Consultation</span><span class="text-2">Book a Consultation</span></span><i><svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10.0035 3.90804L1.41153 12.5L0 11.0885L8.59097 2.49651H1.01922V0.5H12V11.4808H10.0035V3.90804Z" fill="currentColor"></path></svg><svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10.0035 3.90804L1.41153 12.5L0 11.0885L8.59097 2.49651H1.01922V0.5H12V11.4808H10.0035V3.90804Z" fill="currentColor"></path></svg></i></a>
+              <a class="ks-btn-black yellow-bg" href="page-quote.html"><span><span class="text-1">Book a Consultation</span><span class="text-2" data-label="Book a Consultation" aria-hidden="true"></span></span><i><svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10.0035 3.90804L1.41153 12.5L0 11.0885L8.59097 2.49651H1.01922V0.5H12V11.4808H10.0035V3.90804Z" fill="currentColor"></path></svg><svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10.0035 3.90804L1.41153 12.5L0 11.0885L8.59097 2.49651H1.01922V0.5H12V11.4808H10.0035V3.90804Z" fill="currentColor"></path></svg></i></a>
               <a class="mds-wa-btn mds-wa-btn--light" href="https://wa.me/919080198927" target="_blank" rel="noopener"><i class="fab fa-whatsapp" aria-hidden="true"></i> Chat on WhatsApp</a>
             </div>
           </div>
@@ -380,7 +384,7 @@
                   <li><i class="fal fa-envelope" aria-hidden="true"></i> <a href="mailto:manidhidigitalsolutions@gmail.com">manidhidigitalsolutions@gmail.com</a></li>
                   <li><i class="fal fa-clock" aria-hidden="true"></i> Mon – Sat: 10:00 AM – 5:30 PM</li>
                 </ul>
-                <div class="mt-25"><a class="ks-btn-black yellow-bg" href="page-quote.html"><span><span class="text-1">Book a Consultation</span><span class="text-2">Book a Consultation</span></span><i><svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10.0035 3.90804L1.41153 12.5L0 11.0885L8.59097 2.49651H1.01922V0.5H12V11.4808H10.0035V3.90804Z" fill="currentColor"></path></svg><svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10.0035 3.90804L1.41153 12.5L0 11.0885L8.59097 2.49651H1.01922V0.5H12V11.4808H10.0035V3.90804Z" fill="currentColor"></path></svg></i></a></div>
+                <div class="mt-25"><a class="ks-btn-black yellow-bg" href="page-quote.html"><span><span class="text-1">Book a Consultation</span><span class="text-2" data-label="Book a Consultation" aria-hidden="true"></span></span><i><svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10.0035 3.90804L1.41153 12.5L0 11.0885L8.59097 2.49651H1.01922V0.5H12V11.4808H10.0035V3.90804Z" fill="currentColor"></path></svg><svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10.0035 3.90804L1.41153 12.5L0 11.0885L8.59097 2.49651H1.01922V0.5H12V11.4808H10.0035V3.90804Z" fill="currentColor"></path></svg></i></a></div>
               </div>
             </div>
           </aside>
@@ -401,14 +405,21 @@
               <p>Manidhi Digital Solutions helps businesses build a stronger online presence, generate quality enquiries and improve sales follow-up — with a clear strategy behind every step.</p>
             </div>
             <div class="mds-ft-news">
-              <h3 class="mds-ft-news-title">Subscribe to Our Newsletter</h3>
-              <form class="mds-form mds-ft-form" novalidate aria-label="Newsletter signup">
-                <input type="hidden" name="form_type" value="Newsletter subscription">
+              <!-- Free checklist lead form. TODO: final checklist name + PDF link from the client
+                   (the thank-you text is in data-success). -->
+              <h3 class="mds-ft-news-title">Get our free Digital Growth Checklist</h3>
+              <p class="mds-ft-news-sub">Share your details and we&rsquo;ll send the checklist to your WhatsApp and email.</p>
+              <form class="mds-form mds-ft-form mds-ft-form--checklist" novalidate aria-label="Free checklist download" data-success="Thank you! Your free checklist is on its way to your WhatsApp and email.">
+                <input type="hidden" name="form_type" value="Free checklist download">
+                <label class="visually-hidden" for="ft-name">Your name</label>
+                <input id="ft-name" name="name" type="text" placeholder="Your name" autocomplete="name" required>
+                <label class="visually-hidden" for="ft-whatsapp">WhatsApp number</label>
+                <input id="ft-whatsapp" name="whatsapp" type="tel" placeholder="WhatsApp number" autocomplete="tel" inputmode="tel" pattern="\+?[0-9 \-]{10,16}" title="Enter a valid phone number, e.g. +91 90801 98927" required>
                 <label class="visually-hidden" for="ft-email">Email address</label>
-                <input id="ft-email" name="email" type="email" placeholder="Enter your email" autocomplete="email" required>
-                <button type="submit">Subscribe <i class="fal fa-arrow-up-right" aria-hidden="true"></i></button>
+                <input id="ft-email" name="email" type="email" placeholder="Email address" autocomplete="email" required>
+                <button type="submit">Get the free checklist <i class="fal fa-arrow-up-right" aria-hidden="true"></i></button>
               </form>
-              <p class="mds-ft-news-note">No spam. Just practical growth tips. See our <a href="page-privacy-policy.html">Privacy Policy</a>.</p>
+              <p class="mds-ft-news-note">We only use your details to send the checklist and occasional growth tips. See our <a href="page-privacy-policy.html">Privacy Policy</a>.</p>
             </div>
           </div>
 
@@ -497,9 +508,9 @@
 <script src="js/magnific-popup.js"></script>
 <script src="js/swiper.min.js"></script>
 <script src="js/slider-int.js"></script>
-<script src="js/script.js?v=20261129f"></script>
-<script src="js/mds-forms.js?v=20261129e"></script>
-<script src="js/mds-bot.js?v=20261130c"></script>
+<script src="js/script.js?v=20261205b"></script>
+<script src="js/mds-forms.js?v=20261205b"></script>
+<script src="js/mds-bot.js?v=20261205a"></script>
 <script src="js/mds-cal.js?v=20261130a"></script>
 </body>
 

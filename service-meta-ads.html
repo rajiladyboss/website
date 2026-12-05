@@ -33,7 +33,7 @@
 <!-- Stylesheets -->
 <link href="css/bootstrap.min.css" rel="stylesheet">
 <link href="css/style.css" rel="stylesheet">
-<link href="css/mds-custom.css?v=20261130k" rel="stylesheet">
+<link href="css/mds-custom.css?v=20261205g" rel="stylesheet">
 
 <!-- Favicon -->
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -63,6 +63,14 @@
   fbq('track', 'PageView');
 </script>
 -->
+<!-- Microsoft Clarity (heatmaps + session recordings), project zo4dovhxih -->
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zo4dovhxih");
+</script>
 </head>
 
 <body>
@@ -77,6 +85,7 @@
       <div class="mds-pre-bar"><i></i></div>
     </div>
   </div>
+  <script>try{if(sessionStorage.getItem("mdsPre"))document.querySelector(".mds-pre").remove();sessionStorage.setItem("mdsPre","1")}catch(e){}</script>
 
   <!-- Main Header-->
   <header class="main-header header-style-eight inner-page">
@@ -94,13 +103,7 @@
             <nav class="nav main-menu" aria-label="Main">
               <ul class="navigation ms-auto">
                 <li><a href="index.html">Home</a></li>
-                <li class="dropdown"><a href="page-about.html">About</a>
-                  <ul>
-                    <li><a href="page-about.html">About Us</a></li>
-                    <li><a href="page-faq.html">FAQ</a></li>
-                    <li><a href="page-careers.html">Careers</a></li>
-                  </ul>
-                </li>
+                <li><a href="page-about.html">About</a></li>
                 <li class="dropdown current"><a href="page-services.html">Services</a>
                   <ul>
                     <li><a href="page-services.html">All Services</a></li>
@@ -114,6 +117,7 @@
                 </li>
                 <li><a href="page-industries.html">Industries</a></li>
                 <li><a href="blog.html">Blog</a></li>
+                <li><a href="page-careers.html">Careers</a></li>
                 <li><a href="page-contact.html">Contact</a></li>
               </ul>
             </nav>
@@ -126,7 +130,7 @@
               <a class="ks-btn-black yellow-bg mds-header-cta" href="page-quote.html">
                 <span>
                   <span class="text-1">Book a Consultation</span>
-                  <span class="text-2">Book a Consultation</span>
+                  <span class="text-2" data-label="Book a Consultation" aria-hidden="true"></span>
                 </span>
                 <i>
                   <svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10.0035 3.90804L1.41153 12.5L0 11.0885L8.59097 2.49651H1.01922V0.5H12V11.4808H10.0035V3.90804Z" fill="currentColor"></path></svg>
@@ -260,7 +264,33 @@
           <div class="services-details__content">
 
           <p class="mds-lead">Manidhi Digital Solutions is a Meta Ads agency based in Gummidipoondi, working with businesses in Chennai, Tiruvallur, Red Hills and across Tamil Nadu. We plan and manage Facebook and Instagram ads built around one clear goal — genuine enquiries from people who are a good fit for your business — rather than boosting posts and hoping for the best.</p>
-          <div class="mds-detail-image mb-4"><img loading="lazy" width="389" height="286" src="images/resource/service4-3.jpg" alt="Campaign ROI dashboard illustration (placeholder)"></div>
+          <section class="mds-detail-block mds-result" id="result" aria-labelledby="mds-result-h">
+            <span class="mds-result-eyebrow"><i class="fal fa-shopping-bag" aria-hidden="true"></i> Client result &middot; E-commerce brand</span>
+            <h2 id="mds-result-h">8.1x return on ad spend in 38 days</h2>
+            <p>A Meta Ads sales campaign we ran for an online store (client name withheld). This is what 38 days of ad spend brought in.</p>
+            <ul class="mds-result-stats">
+              <li class="is-key"><strong>&#8377;1,91,308</strong><span>Total sales</span></li>
+              <li><strong>&#8377;23,685</strong><span>Total ad spend</span></li>
+              <li class="is-key"><strong>8.1x</strong><span>Return on ad spend</span></li>
+              <li><strong>78</strong><span>Orders received</span></li>
+              <li><strong>&#8377;2,453</strong><span>Average order value</span></li>
+              <li><strong>&#8377;304</strong><span>Ad cost per order</span></li>
+            </ul>
+            <figure class="mds-result-chart" data-sales="[1949, 4251, 6259, 25449, 25685, 25862, 31767, 42985, 49657, 49894, 57510, 61998, 64301, 66013, 67135, 67253, 70264, 80834, 82723, 84317, 90753, 95831, 109530, 111773, 121162, 138580, 144367, 145193, 146906, 148972, 151039, 156353, 162553, 162966, 175425, 185344, 185817, 191308]" data-spend="[707, 1061, 1237, 1414, 1944, 2651, 3182, 3712, 4419, 4949, 5833, 6717, 7424, 8131, 8661, 9368, 10075, 11077, 11842, 12550, 12903, 13787, 14140, 14847, 15378, 15908, 16261, 16792, 17145, 17499, 18147, 18736, 19325, 20150, 21034, 21917, 22801, 23685]">
+              <figcaption><strong>Every &#8377;1 spent on ads brought back &#8377;8 in sales</strong><span>Cumulative sales vs cumulative ad spend, day 1 to 38</span></figcaption>
+              <div class="mds-result-legend" aria-hidden="true"><span><i style="background:#D63384"></i>Sales</span><span><i style="background:#6B2BA0"></i>Ad spend</span></div>
+              <div class="mds-result-plotwrap">
+                <div class="mds-result-plot" role="img" aria-label="Line chart. Cumulative sales rise from about &#8377;2,000 on day 1 to &#8377;1,91,308 on day 38, while cumulative ad spend rises steadily to &#8377;23,685."></div>
+                <div class="mds-result-tip" hidden></div>
+              </div>
+              <details class="mds-result-table">
+                <summary>See the day-by-day numbers</summary>
+                <div class="mds-result-tablewrap"><table><thead><tr><th scope="col">Day</th><th scope="col">Sales so far</th><th scope="col">Ad spend so far</th></tr></thead><tbody><tr><td>Day 1</td><td>₹1,949</td><td>₹707</td></tr><tr><td>Day 2</td><td>₹4,251</td><td>₹1,061</td></tr><tr><td>Day 3</td><td>₹6,259</td><td>₹1,237</td></tr><tr><td>Day 4</td><td>₹25,449</td><td>₹1,414</td></tr><tr><td>Day 5</td><td>₹25,685</td><td>₹1,944</td></tr><tr><td>Day 6</td><td>₹25,862</td><td>₹2,651</td></tr><tr><td>Day 7</td><td>₹31,767</td><td>₹3,182</td></tr><tr><td>Day 8</td><td>₹42,985</td><td>₹3,712</td></tr><tr><td>Day 9</td><td>₹49,657</td><td>₹4,419</td></tr><tr><td>Day 10</td><td>₹49,894</td><td>₹4,949</td></tr><tr><td>Day 11</td><td>₹57,510</td><td>₹5,833</td></tr><tr><td>Day 12</td><td>₹61,998</td><td>₹6,717</td></tr><tr><td>Day 13</td><td>₹64,301</td><td>₹7,424</td></tr><tr><td>Day 14</td><td>₹66,013</td><td>₹8,131</td></tr><tr><td>Day 15</td><td>₹67,135</td><td>₹8,661</td></tr><tr><td>Day 16</td><td>₹67,253</td><td>₹9,368</td></tr><tr><td>Day 17</td><td>₹70,264</td><td>₹10,075</td></tr><tr><td>Day 18</td><td>₹80,834</td><td>₹11,077</td></tr><tr><td>Day 19</td><td>₹82,723</td><td>₹11,842</td></tr><tr><td>Day 20</td><td>₹84,317</td><td>₹12,550</td></tr><tr><td>Day 21</td><td>₹90,753</td><td>₹12,903</td></tr><tr><td>Day 22</td><td>₹95,831</td><td>₹13,787</td></tr><tr><td>Day 23</td><td>₹1,09,530</td><td>₹14,140</td></tr><tr><td>Day 24</td><td>₹1,11,773</td><td>₹14,847</td></tr><tr><td>Day 25</td><td>₹1,21,162</td><td>₹15,378</td></tr><tr><td>Day 26</td><td>₹1,38,580</td><td>₹15,908</td></tr><tr><td>Day 27</td><td>₹1,44,367</td><td>₹16,261</td></tr><tr><td>Day 28</td><td>₹1,45,193</td><td>₹16,792</td></tr><tr><td>Day 29</td><td>₹1,46,906</td><td>₹17,145</td></tr><tr><td>Day 30</td><td>₹1,48,972</td><td>₹17,499</td></tr><tr><td>Day 31</td><td>₹1,51,039</td><td>₹18,147</td></tr><tr><td>Day 32</td><td>₹1,56,353</td><td>₹18,736</td></tr><tr><td>Day 33</td><td>₹1,62,553</td><td>₹19,325</td></tr><tr><td>Day 34</td><td>₹1,62,966</td><td>₹20,150</td></tr><tr><td>Day 35</td><td>₹1,75,425</td><td>₹21,034</td></tr><tr><td>Day 36</td><td>₹1,85,344</td><td>₹21,917</td></tr><tr><td>Day 37</td><td>₹1,85,817</td><td>₹22,801</td></tr><tr><td>Day 38</td><td>₹1,91,308</td><td>₹23,685</td></tr></tbody></table></div>
+              </details>
+              <p class="mds-result-note">Daily values are read from the campaign report chart; totals are exact.</p>
+            </figure>
+            <a class="mds-result-cta" href="page-contact.html" data-mds-book>Want numbers like these? Book a free strategy call <i class="fal fa-arrow-up-right" aria-hidden="true"></i></a>
+          </section>
           <section class="mds-detail-block">
             <h2>Facebook and Instagram ads with a clear objective</h2>
             <p>We create and manage Facebook and Instagram advertising campaigns based on your objective, audience, offer and budget. Campaigns may focus on WhatsApp enquiries, lead forms, website conversions or retargeting. We monitor results and optimize based on meaningful performance data.</p>
@@ -381,7 +411,7 @@
             <h2>Let's talk about your goals</h2>
             <p>Planning Facebook or Instagram ads? Tell us about your offer and budget, and we'll suggest a practical starting plan.</p>
             <div class="mds-hero-actions">
-              <a class="ks-btn-black yellow-bg" href="page-quote.html"><span><span class="text-1">Book a Consultation</span><span class="text-2">Book a Consultation</span></span><i><svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10.0035 3.90804L1.41153 12.5L0 11.0885L8.59097 2.49651H1.01922V0.5H12V11.4808H10.0035V3.90804Z" fill="currentColor"></path></svg><svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10.0035 3.90804L1.41153 12.5L0 11.0885L8.59097 2.49651H1.01922V0.5H12V11.4808H10.0035V3.90804Z" fill="currentColor"></path></svg></i></a>
+              <a class="ks-btn-black yellow-bg" href="page-quote.html"><span><span class="text-1">Book a Consultation</span><span class="text-2" data-label="Book a Consultation" aria-hidden="true"></span></span><i><svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10.0035 3.90804L1.41153 12.5L0 11.0885L8.59097 2.49651H1.01922V0.5H12V11.4808H10.0035V3.90804Z" fill="currentColor"></path></svg><svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10.0035 3.90804L1.41153 12.5L0 11.0885L8.59097 2.49651H1.01922V0.5H12V11.4808H10.0035V3.90804Z" fill="currentColor"></path></svg></i></a>
               <a class="mds-wa-btn mds-wa-btn--light" href="https://wa.me/919080198927" target="_blank" rel="noopener"><i class="fab fa-whatsapp" aria-hidden="true"></i> Chat on WhatsApp</a>
             </div>
           </div>
@@ -406,7 +436,7 @@
                   <li><i class="fal fa-envelope" aria-hidden="true"></i> <a href="mailto:manidhidigitalsolutions@gmail.com">manidhidigitalsolutions@gmail.com</a></li>
                   <li><i class="fal fa-clock" aria-hidden="true"></i> Mon – Sat: 10:00 AM – 5:30 PM</li>
                 </ul>
-                <div class="mt-25"><a class="ks-btn-black yellow-bg" href="page-quote.html"><span><span class="text-1">Book a Consultation</span><span class="text-2">Book a Consultation</span></span><i><svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10.0035 3.90804L1.41153 12.5L0 11.0885L8.59097 2.49651H1.01922V0.5H12V11.4808H10.0035V3.90804Z" fill="currentColor"></path></svg><svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10.0035 3.90804L1.41153 12.5L0 11.0885L8.59097 2.49651H1.01922V0.5H12V11.4808H10.0035V3.90804Z" fill="currentColor"></path></svg></i></a></div>
+                <div class="mt-25"><a class="ks-btn-black yellow-bg" href="page-quote.html"><span><span class="text-1">Book a Consultation</span><span class="text-2" data-label="Book a Consultation" aria-hidden="true"></span></span><i><svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10.0035 3.90804L1.41153 12.5L0 11.0885L8.59097 2.49651H1.01922V0.5H12V11.4808H10.0035V3.90804Z" fill="currentColor"></path></svg><svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10.0035 3.90804L1.41153 12.5L0 11.0885L8.59097 2.49651H1.01922V0.5H12V11.4808H10.0035V3.90804Z" fill="currentColor"></path></svg></i></a></div>
               </div>
             </div>
           </aside>
@@ -427,14 +457,21 @@
               <p>Manidhi Digital Solutions helps businesses build a stronger online presence, generate quality enquiries and improve sales follow-up — with a clear strategy behind every step.</p>
             </div>
             <div class="mds-ft-news">
-              <h3 class="mds-ft-news-title">Subscribe to Our Newsletter</h3>
-              <form class="mds-form mds-ft-form" novalidate aria-label="Newsletter signup">
-                <input type="hidden" name="form_type" value="Newsletter subscription">
+              <!-- Free checklist lead form. TODO: final checklist name + PDF link from the client
+                   (the thank-you text is in data-success). -->
+              <h3 class="mds-ft-news-title">Get our free Digital Growth Checklist</h3>
+              <p class="mds-ft-news-sub">Share your details and we&rsquo;ll send the checklist to your WhatsApp and email.</p>
+              <form class="mds-form mds-ft-form mds-ft-form--checklist" novalidate aria-label="Free checklist download" data-success="Thank you! Your free checklist is on its way to your WhatsApp and email.">
+                <input type="hidden" name="form_type" value="Free checklist download">
+                <label class="visually-hidden" for="ft-name">Your name</label>
+                <input id="ft-name" name="name" type="text" placeholder="Your name" autocomplete="name" required>
+                <label class="visually-hidden" for="ft-whatsapp">WhatsApp number</label>
+                <input id="ft-whatsapp" name="whatsapp" type="tel" placeholder="WhatsApp number" autocomplete="tel" inputmode="tel" pattern="\+?[0-9 \-]{10,16}" title="Enter a valid phone number, e.g. +91 90801 98927" required>
                 <label class="visually-hidden" for="ft-email">Email address</label>
-                <input id="ft-email" name="email" type="email" placeholder="Enter your email" autocomplete="email" required>
-                <button type="submit">Subscribe <i class="fal fa-arrow-up-right" aria-hidden="true"></i></button>
+                <input id="ft-email" name="email" type="email" placeholder="Email address" autocomplete="email" required>
+                <button type="submit">Get the free checklist <i class="fal fa-arrow-up-right" aria-hidden="true"></i></button>
               </form>
-              <p class="mds-ft-news-note">No spam. Just practical growth tips. See our <a href="page-privacy-policy.html">Privacy Policy</a>.</p>
+              <p class="mds-ft-news-note">We only use your details to send the checklist and occasional growth tips. See our <a href="page-privacy-policy.html">Privacy Policy</a>.</p>
             </div>
           </div>
 
@@ -523,9 +560,10 @@
 <script src="js/magnific-popup.js"></script>
 <script src="js/swiper.min.js"></script>
 <script src="js/slider-int.js"></script>
-<script src="js/script.js?v=20261129f"></script>
-<script src="js/mds-forms.js?v=20261129e"></script>
-<script src="js/mds-bot.js?v=20261130c"></script>
+<script src="js/script.js?v=20261205b"></script>
+<script src="js/mds-forms.js?v=20261205b"></script>
+<script src="js/mds-result-chart.js?v=20261205a" defer></script>
+<script src="js/mds-bot.js?v=20261205a"></script>
 <script src="js/mds-cal.js?v=20261130a"></script>
 </body>
 

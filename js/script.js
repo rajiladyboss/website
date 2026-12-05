@@ -50,11 +50,14 @@ var THEMEMASCOT = {};
 
 	var windowOn = $(window);
 	// PreLoader Js
-	// keep the MANIDHI® wordmark up long enough for its intro (~1.4s), then fade
+	// Speed (Dec 2026): hide as soon as the page's HTML is ready (not after every image,
+	// video and third-party widget has loaded), with a short minimum so the
+	// MANIDHI® intro doesn't flash. Shown once per visit: an inline script right after
+	// the preloader markup removes it on later page views in the same tab session.
 	var preloaderStart = Date.now();
-	windowOn.on('load', function () {
-		var wait = Math.max(0, 1400 - (Date.now() - preloaderStart));
-		setTimeout(function () { $('.preloader').fadeOut(500); }, wait);
+	$(function () {
+		var wait = Math.max(0, 600 - (Date.now() - preloaderStart));
+		setTimeout(function () { $('.preloader').fadeOut(250); }, wait);
 	});
 
 	//Update Header Style and Scroll to Top
@@ -324,13 +327,10 @@ var THEMEMASCOT = {};
 		gsap.config({
 			nullTargetWarn: false,
 		});
-		let smoother = ScrollSmoother.create({
-			smooth: 1,
-			effects: true,
-			smoothTouch: 0.1,
-			normalizeScroll: false,
-			ignoreMobileResize: true,
-		});
+		// ScrollSmoother switched off (Dec 2026): its 1s scroll lag made the page race past
+		// sections whose height changes after load (Wistia videos, lazy images). Native
+		// scrolling follows the wheel/finger exactly. No page uses data-speed / data-lag.
+		// let smoother = ScrollSmoother.create({ smooth: 1, effects: true, smoothTouch: 0.1, normalizeScroll: false, ignoreMobileResize: true });
 	}
 
 	// project panel

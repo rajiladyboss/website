@@ -2244,6 +2244,41 @@ h3.ks-project-title {
 }
 .mds-ft-news-note a { color: var(--ft-text); text-decoration: underline; }
 
+/* Free checklist form (Name + WhatsApp + Email): separate pill fields */
+.mds-ft-news-sub { margin: -6px 0 16px; font-size: 15px; line-height: 1.6; color: var(--ft-text); }
+.mds-ft-form.mds-ft-form--checklist {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+.mds-ft-form.mds-ft-form--checklist input {
+  width: 100%;
+  min-width: 0;
+  height: 50px;
+  padding: 0 20px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 100px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+.mds-ft-form.mds-ft-form--checklist input::placeholder { color: var(--ft-muted); }
+.mds-ft-form.mds-ft-form--checklist input:focus { border-color: rgba(249, 212, 2, 0.6); }
+.mds-ft-form--checklist input[type="email"],
+.mds-ft-form--checklist button,
+.mds-ft-form--checklist .mds-form-status { grid-column: 1 / -1; }
+.mds-ft-form--checklist button { justify-content: center; width: 100%; }
+@media (max-width: 575.98px) {
+  .mds-ft-form.mds-ft-form--checklist { grid-template-columns: 1fr; border-radius: 0; }
+}
+
 /* Link columns */
 .mds-ft-cols {
   display: grid;
@@ -3409,4 +3444,144 @@ body.mobile-menu-visible .mds-bot { display: none; }
 @media (max-width: 575.98px) {
   .mds-ct-tabs [role="tab"] { font-size: 14px; padding: 0 10px; }
   .mds-ct-cal-frame { min-height: 520px; }
+}
+
+/* ---------- Client result block (service-meta-ads): stats + cumulative chart ---------- */
+.mds-result { padding: 34px; border: 1px solid var(--mds-border, #EADFF0); border-radius: 24px; background: linear-gradient(180deg, #FBF6FD 0%, #fff 60%); }
+.mds-result-eyebrow { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 12px; padding: 6px 12px; border-radius: 999px; font-size: 13px; font-weight: 700; letter-spacing: .04em; color: #C2185B; background: #FCE7F3; }
+.mds-result h2 { margin-bottom: 10px; }
+.mds-result-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 24px 0 28px; padding: 0; list-style: none; }
+.mds-result-stats li { position: relative; padding: 18px 18px 16px 22px; border-radius: 16px; background: #fff; border: 1px solid #EEE6F2; overflow: hidden; }
+.mds-result-stats li::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 5px; background: #6B2BA0; }
+.mds-result-stats li.is-key { background: #2B0042; border-color: #2B0042; }
+.mds-result-stats li.is-key::before { background: #F9D402; }
+.mds-result-stats strong { display: block; font-size: clamp(22px, 2.3vw, 30px); line-height: 1.1; font-weight: 800; letter-spacing: -.02em; color: #2B0042; }
+.mds-result-stats span { display: block; margin-top: 6px; font-size: 14px; color: #6E6178; }
+.mds-result-stats li.is-key strong { color: #fff; }
+.mds-result-stats li.is-key span { color: rgba(255, 255, 255, .75); }
+.mds-result-chart { margin: 0; padding: 22px 22px 16px; border-radius: 18px; background: #fff; border: 1px solid #EEE6F2; }
+.mds-result-chart figcaption strong { display: block; font-size: 19px; line-height: 1.3; color: #2B0042; }
+.mds-result-chart figcaption span { display: block; margin-top: 4px; font-size: 14px; color: #7A6B85; }
+.mds-result-legend { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 14px 0 6px; font-size: 14px; color: #2B0042; }
+.mds-result-legend span { display: inline-flex; align-items: center; gap: 8px; }
+.mds-result-legend i { width: 18px; height: 4px; border-radius: 4px; display: inline-block; }
+.mds-result-plotwrap { position: relative; }
+.mds-result-plot { width: 100%; min-height: 0; touch-action: pan-y; }
+.mds-result-chart:not(.is-js) .mds-result-plot, .mds-result-chart:not(.is-js) .mds-result-legend { display: none; }
+.mds-result-plot svg { display: block; font-family: inherit; }
+.mds-result-tip { position: absolute; z-index: 2; display: flex; flex-direction: column; gap: 3px; min-width: 170px; padding: 10px 12px; border-radius: 12px; font-size: 13px; color: #2B0042; background: #fff; box-shadow: 0 12px 30px rgba(43, 0, 66, .18); pointer-events: none; }
+.mds-result-tip span { display: flex; align-items: center; gap: 6px; }
+.mds-result-tip span b { margin-left: auto; padding-left: 10px; }
+.mds-result-tip i { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+.mds-result-tip em { margin-top: 3px; font-style: normal; font-weight: 700; color: #C2185B; }
+.mds-result-table { margin-top: 10px; font-size: 14px; }
+.mds-result-table summary { cursor: pointer; font-weight: 600; color: #3A0057; }
+.mds-result-tablewrap { max-height: 280px; overflow: auto; margin-top: 10px; border: 1px solid #EEE6F2; border-radius: 12px; }
+.mds-result-table table { width: 100%; border-collapse: collapse; }
+.mds-result-table th, .mds-result-table td { padding: 7px 12px; text-align: right; border-bottom: 1px solid #F3EDF6; }
+.mds-result-table th:first-child, .mds-result-table td:first-child { text-align: left; }
+.mds-result-table thead th { position: sticky; top: 0; background: #FBF6FD; color: #2B0042; }
+.mds-result-chart:not(.is-js) .mds-result-table { display: block; }
+.mds-result-note { margin: 10px 0 0; font-size: 12.5px; color: #8A7C94; }
+.mds-result-cta { display: inline-flex; align-items: center; gap: 8px; margin-top: 22px; font-weight: 700; color: #3A0057 !important; }
+.mds-result-cta:hover { color: #C2185B !important; }
+@media (max-width: 767.98px) {
+  .mds-result { padding: 22px 16px; border-radius: 20px; }
+  .mds-result-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .mds-result-stats li { padding: 14px 12px 12px 16px; }
+  .mds-result-chart { padding: 16px 12px 12px; }
+}
+
+/* ---------- Header menu: 7 top-level items (Careers added) must fit on one line ----------
+   The nav column takes the free space and the button column shrinks to its content;
+   item gaps tighten on 1200-1439px screens. */
+@media (min-width: 1200px) {
+  .main-header .main-box > .col-xl-6 { flex: 1 1 0; width: auto; max-width: none; }
+  .main-header .main-box > .col-xl-4 { flex: 0 0 auto; width: auto; }
+  .main-header .main-box .nav-outer { display: flex; justify-content: center; }
+  .main-header .main-menu .navigation { white-space: nowrap; }
+  .main-header .main-menu .navigation > li { margin-right: 38px; }
+  .main-header .main-menu .navigation > li:last-child { margin-right: 0; }
+}
+@media (min-width: 1200px) and (max-width: 1439.98px) {
+  .main-header .main-menu .navigation > li { margin-right: 26px; }
+}
+
+/* chat assistant: AI robot avatar (replaces the sparkle in header + teaser) */
+.mds-bot-avatar.mds-bot-robot { padding: 5px; }
+.mds-bot-teaser-mark.mds-bot-robot { padding: 3px; background: linear-gradient(145deg, #4B0A6E, #2B0042); }
+.mds-bot-robot svg { display: block; overflow: visible; filter: drop-shadow(0 3px 6px rgba(0, 0, 0, .25)); }
+@media (prefers-reduced-motion: no-preference) {
+  .mds-bot-robot-eyes { transform-box: fill-box; transform-origin: center; animation: mdsRobotBlink 4.5s infinite; }
+  .mds-bot-robot-tip { animation: mdsRobotTip 2.2s ease-in-out infinite; }
+}
+@keyframes mdsRobotBlink { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(.15); } }
+@keyframes mdsRobotTip { 0%, 100% { opacity: 1; } 50% { opacity: .45; } }
+
+.mds-bot-avatar.mds-bot-robot { flex-basis: 52px; width: 52px; height: 52px; padding: 3px; }
+.mds-bot-msg--bot.is-first::before {          /* small robot beside the assistant's messages */
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cline x1='24' y1='10' x2='24' y2='5.2' stroke='%23F9D402' stroke-width='2.4' stroke-linecap='round'/%3E%3Ccircle cx='24' cy='4.4' r='3' fill='%23F9D402'/%3E%3Crect x='5' y='20' width='5' height='10' rx='2.5' fill='%23FF7AD0'/%3E%3Crect x='38' y='20' width='5' height='10' rx='2.5' fill='%23FF7AD0'/%3E%3Crect x='9' y='10' width='30' height='29' rx='10' fill='%23FFFFFF'/%3E%3Crect x='12.5' y='16.5' width='23' height='13.5' rx='6.75' fill='%232B0042'/%3E%3Ccircle cx='19.2' cy='23.2' r='3' fill='%235EEBFF'/%3E%3Ccircle cx='28.8' cy='23.2' r='3' fill='%235EEBFF'/%3E%3Cpath d='M20.2 33.6c2.4 1.9 5.2 1.9 7.6 0' fill='none' stroke='%23C2185B' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center / 22px no-repeat, linear-gradient(145deg, #E8459C 0%, #8E1FB8 50%, #3A0057 100%);
+}
+
+/* Hover-roll buttons: the second label is drawn from data-label so the text
+   isn't duplicated for Google, screen readers or copy-paste. */
+.text-2[data-label]::before { content: attr(data-label); }
+
+/* ---------- Eyebrow labels: one style site-wide ("● LABEL") ----------------
+   Same look as the hero labels (.mds-hx-eyebrow, .svx-eyebrow, .mds-bx-eyebrow):
+   uppercase, tracked, with a dot. Pink dot + violet text on light sections,
+   gold on dark sections. */
+.ks-section-subtitle,
+.mds-rec-eyebrow,
+.mds-pf-eyebrow,
+.mds-tmx-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--mds-violet);
+}
+.ks-section-subtitle::before,
+.mds-rec-eyebrow::before,
+.mds-pf-eyebrow::before,
+.mds-tmx-eyebrow::before {
+  content: "";
+  flex: 0 0 8px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--mds-pink, #E8459C);
+}
+.ks-section-subtitle.style-2,
+.ks-section-subtitle.text-white,
+.ks-service-area .ks-section-subtitle,
+.ks-choose-2-area .ks-section-subtitle,
+.ks-contact-area.black-bg .ks-section-subtitle,
+.ks-funfact-area .ks-section-subtitle,
+.ks-choose-area .ks-section-subtitle,
+.mds-section--dark .ks-section-subtitle,
+.page-title .ks-section-subtitle,
+.mds-tmx-eyebrow {
+  color: var(--mds-gold) !important;
+}
+.ks-section-subtitle.style-2::before,
+.ks-section-subtitle.text-white::before,
+.ks-service-area .ks-section-subtitle::before,
+.ks-choose-2-area .ks-section-subtitle::before,
+.ks-contact-area.black-bg .ks-section-subtitle::before,
+.ks-funfact-area .ks-section-subtitle::before,
+.ks-choose-area .ks-section-subtitle::before,
+.mds-section--dark .ks-section-subtitle::before,
+.page-title .ks-section-subtitle::before,
+.mds-tmx-eyebrow::before {
+  background: var(--mds-gold);
 }

@@ -33,9 +33,9 @@
 <!-- Stylesheets -->
 <link href="css/bootstrap.min.css" rel="stylesheet">
 <link href="css/style.css" rel="stylesheet">
-<link href="css/mds-custom.css?v=20261130k" rel="stylesheet">
-<link href="css/mds-home.css?v=20261130h" rel="stylesheet">
-<link href="css/mds-team.css?v=20261130c" rel="stylesheet">
+<link href="css/mds-custom.css?v=20261205g" rel="stylesheet">
+<link href="css/mds-home.css?v=20261205i" rel="stylesheet">
+<link href="css/mds-team.css?v=20261205b" rel="stylesheet">
 <link href="css/mds-blog.css?v=20261130b" rel="stylesheet">
 
 <!-- Favicon -->
@@ -147,6 +147,14 @@
   "foundingDate": "2023-10"
 }
 </script>
+<!-- Microsoft Clarity (heatmaps + session recordings), project zo4dovhxih -->
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zo4dovhxih");
+</script>
 </head>
 
 <body class="mds-home">
@@ -164,6 +172,7 @@
       <div class="mds-pre-bar"><i></i></div>
     </div>
   </div>
+  <script>try{if(sessionStorage.getItem("mdsPre"))document.querySelector(".mds-pre").remove();sessionStorage.setItem("mdsPre","1")}catch(e){}</script>
 
   <!-- Header area Start-->
   <header class="main-header header-style-one">
@@ -181,13 +190,7 @@
             <nav class="nav main-menu" aria-label="Main">
               <ul class="navigation">
                 <li class="current"><a href="index.html">Home</a></li>
-                <li class="dropdown"><a href="page-about.html">About</a>
-                  <ul>
-                    <li><a href="page-about.html">About Us</a></li>
-                    <li><a href="page-faq.html">FAQ</a></li>
-                    <li><a href="page-careers.html">Careers</a></li>
-                  </ul>
-                </li>
+                <li><a href="page-about.html">About</a></li>
                 <li class="dropdown"><a href="page-services.html">Services</a>
                   <ul>
                     <li><a href="page-services.html">All Services</a></li>
@@ -201,6 +204,7 @@
                 </li>
                 <li><a href="page-industries.html">Industries</a></li>
                 <li><a href="blog.html">Blog</a></li>
+                <li><a href="page-careers.html">Careers</a></li>
                 <li><a href="page-contact.html">Contact</a></li>
               </ul>
             </nav>
@@ -213,7 +217,7 @@
               <a class="ks-btn-black yellow-bg mds-header-cta" href="page-quote.html">
                 <span>
                   <span class="text-1">Book a Consultation</span>
-                  <span class="text-2">Book a Consultation</span>
+                  <span class="text-2" data-label="Book a Consultation" aria-hidden="true"></span>
                 </span>
                 <i>
                   <svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10.0035 3.90804L1.41153 12.5L0 11.0885L8.59097 2.49651H1.01922V0.5H12V11.4808H10.0035V3.90804Z" fill="currentColor"></path></svg>
@@ -343,7 +347,7 @@
 
           <picture class="mds-hx-person">
             <source srcset="images/mds/founder-hero.webp" type="image/webp">
-            <img src="images/mds/founder-hero.png" width="852" height="1500" alt="Rajeswari Kumaravel (Raji), Founder of Manidhi Digital Solutions" fetchpriority="high">
+            <img src="images/mds/founder-hero.png" width="855" height="1341" alt="Rajeswari Kumaravel (Raji), Founder of Manidhi Digital Solutions" fetchpriority="high">
           </picture>
 
           <div class="mds-hx-bottom">
@@ -377,40 +381,19 @@
         </div>
       </div>
 
-      <!-- brand-area-start -->
-      <!-- Enable after client permission + logo files: New Mani Textiles, Sia Sports Flooring, other approved clients -->
-      <div class="ks-brand-area p-relative d-none">
-        <img loading="lazy" width="1920" height="458" class="ks-brand-shape-1" src="images/shape/brand-bg-1-1.png" alt="" role="presentation">
-        <div class="container">
-          <div class="ks-brand-ptb">
-            <div class="row align-items-center">
-              <div class="col-xl-3 col-lg-3 col-md-4">
-                <div class="ks-brand-text">
-                  <a href="page-about.html">Trusted By <br>Growing Businesses
-                    <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <path d="M0 13.4121L11.1668 2.24543H3.87542V0H15V11.1246H12.7546V3.8332L1.58789 15L0 13.4121Z" fill="#3A0057" />
-                    </svg>
-                  </a>
-                </div>
-              </div>
-              <div class="col-xl-9 col-lg-9 col-md-8">
-                <div class="swiper ks-brand-active">
-                  <div class="swiper-wrapper slider-transtion d-flex align-items-center">
-                    <div class="swiper-slide"><div class="ks-brand-item"><img loading="lazy" width="73" height="60" src="images/brand/brand-1-4.png" alt="Client logo placeholder"></div></div>
-                    <div class="swiper-slide"><div class="ks-brand-item"><img loading="lazy" width="59" height="60" src="images/brand/brand-1-1.png" alt="Client logo placeholder"></div></div>
-                    <div class="swiper-slide"><div class="ks-brand-item"><img loading="lazy" width="72" height="60" src="images/brand/brand-1-2.png" alt="Client logo placeholder"></div></div>
-                    <div class="swiper-slide"><div class="ks-brand-item"><img loading="lazy" width="48" height="60" src="images/brand/brand-1-3.png" alt="Client logo placeholder"></div></div>
-                    <div class="swiper-slide"><div class="ks-brand-item"><img loading="lazy" width="73" height="60" src="images/brand/brand-1-4.png" alt="Client logo placeholder"></div></div>
-                    <div class="swiper-slide"><div class="ks-brand-item"><img loading="lazy" width="60" height="60" src="images/brand/brand-1-5.png" alt="Client logo placeholder"></div></div>
-                    <div class="swiper-slide"><div class="ks-brand-item"><img loading="lazy" width="72" height="60" src="images/brand/brand-1-2.png" alt="Client logo placeholder"></div></div>
-                  </div>
-                </div>
-              </div>
+      <!-- clients-area-start: client logo marquee (logos in images/clients) -->
+      <section class="mds-clients" aria-labelledby="clients-heading">
+        <div class="container mds-clients-inner">
+          <h2 id="clients-heading" class="mds-clients-label"><b>Trusted by</b> growing businesses across Tamil&nbsp;Nadu</h2>
+          <div class="mds-clients-viewport">
+            <div class="mds-clients-track">
+              <ul class="mds-clients-group"><li><img src="images/clients/print2pack.webp" width="436" height="160" alt="Print2Pack" loading="lazy"></li><li><img src="images/clients/sri-meenakshi-catering.webp" width="159" height="160" alt="Sri Meenakshi Catering Services" loading="lazy"></li><li><img src="images/clients/arun-coaching.webp" width="480" height="146" alt="A-RUN Coaching Systems" loading="lazy"></li><li><img src="images/clients/bmt-vilakku-thiri.webp" width="172" height="160" alt="BMT Pure Paruthi Panju Vilakku Thiri" loading="lazy"></li><li><img src="images/clients/pks.webp" width="360" height="160" alt="P.K.S." loading="lazy"></li><li aria-hidden="true"><img src="images/clients/print2pack.webp" width="436" height="160" alt="" loading="lazy"></li><li aria-hidden="true"><img src="images/clients/sri-meenakshi-catering.webp" width="159" height="160" alt="" loading="lazy"></li><li aria-hidden="true"><img src="images/clients/arun-coaching.webp" width="480" height="146" alt="" loading="lazy"></li><li aria-hidden="true"><img src="images/clients/bmt-vilakku-thiri.webp" width="172" height="160" alt="" loading="lazy"></li><li aria-hidden="true"><img src="images/clients/pks.webp" width="360" height="160" alt="" loading="lazy"></li></ul>
+              <ul class="mds-clients-group" aria-hidden="true"><li><img src="images/clients/print2pack.webp" width="436" height="160" alt="" loading="lazy"></li><li><img src="images/clients/sri-meenakshi-catering.webp" width="159" height="160" alt="" loading="lazy"></li><li><img src="images/clients/arun-coaching.webp" width="480" height="146" alt="" loading="lazy"></li><li><img src="images/clients/bmt-vilakku-thiri.webp" width="172" height="160" alt="" loading="lazy"></li><li><img src="images/clients/pks.webp" width="360" height="160" alt="" loading="lazy"></li><li><img src="images/clients/print2pack.webp" width="436" height="160" alt="" loading="lazy"></li><li><img src="images/clients/sri-meenakshi-catering.webp" width="159" height="160" alt="" loading="lazy"></li><li><img src="images/clients/arun-coaching.webp" width="480" height="146" alt="" loading="lazy"></li><li><img src="images/clients/bmt-vilakku-thiri.webp" width="172" height="160" alt="" loading="lazy"></li><li><img src="images/clients/pks.webp" width="360" height="160" alt="" loading="lazy"></li></ul>
             </div>
           </div>
         </div>
-      </div>
-      <!-- brand-area-end -->
+      </section>
+      <!-- clients-area-end -->
 
       <!-- compare-area-start -->
       <section class="mds-cmp is-on" aria-labelledby="cmp-heading">
@@ -449,10 +432,10 @@
             <a class="mds-cmp-btn" href="page-about.html">Read our story <i class="fal fa-arrow-up-right" aria-hidden="true"></i></a>
             <div class="mds-cmp-trust">
               <div class="mds-cmp-avatars" aria-hidden="true">
-                <img loading="lazy" width="48" height="48" src="images/mds/client-avatar-1.webp" alt="">
-                <img loading="lazy" width="48" height="48" src="images/mds/client-avatar-2.webp" alt="">
-                <img loading="lazy" width="48" height="48" src="images/mds/client-avatar-3.webp" alt="">
-                <img loading="lazy" width="48" height="48" src="images/mds/client-avatar-4.webp" alt="">
+                <img loading="lazy" width="48" height="48" src="images/clients/sri-meenakshi-catering-sq.webp" alt="">
+                <img loading="lazy" width="48" height="48" src="images/clients/bmt-vilakku-thiri-sq.webp" alt="">
+                <img loading="lazy" width="48" height="48" src="images/clients/pks-sq.webp" alt="">
+                <img loading="lazy" width="48" height="48" src="images/clients/print2pack-sq.webp" alt="">
               </div>
               <p><strong>70+ clients</strong> across <strong>12+ industries</strong><span>Startups, SMEs and local brands across Tamil Nadu</span></p>
             </div>
@@ -470,7 +453,7 @@
           <div class="row">
             <div class="col-xl-6 col-lg-6">
               <div class="ks-section-title-wrap">
-                <span class="ks-section-subtitle text-white style-2"><i>//</i> our growth so far</span>
+                <span class="ks-section-subtitle text-white style-2">our growth so far</span>
                 <h2 class="ks-section-title text-white"> Built on Clarity, <br> Driven by <br> Results</h2>
               </div>
             </div>
@@ -480,7 +463,7 @@
                   <div class="ks-funfact-item d-flex align-items-center justify-content-between">
                     <div class="d-flex align-items-center">
                       <span class="ks-funfact-icon mds-funfact-icon"><i class="fal fa-users" aria-hidden="true"></i></span>
-                      <p class="ks-funfact-number mb-0"><i class="purecounter" data-purecounter-duration="1" data-purecounter-end="70">0</i><span class="mds-stat-suffix">+</span></p>
+                      <p class="ks-funfact-number mb-0"><i class="purecounter" data-purecounter-duration="1" data-purecounter-end="70">70</i><span class="mds-stat-suffix">+</span></p>
                     </div>
                     <span>Clients Served</span>
                   </div>
@@ -489,7 +472,7 @@
                   <div class="ks-funfact-item d-flex align-items-center justify-content-between">
                     <div class="d-flex align-items-center">
                       <span class="ks-funfact-icon mds-funfact-icon"><i class="fal fa-industry" aria-hidden="true"></i></span>
-                      <p class="ks-funfact-number mb-0"><i class="purecounter" data-purecounter-duration="1" data-purecounter-end="12">0</i><span class="mds-stat-suffix">+</span></p>
+                      <p class="ks-funfact-number mb-0"><i class="purecounter" data-purecounter-duration="1" data-purecounter-end="12">12</i><span class="mds-stat-suffix">+</span></p>
                     </div>
                     <span>Industries Served</span>
                   </div>
@@ -498,7 +481,7 @@
                   <div class="ks-funfact-item d-flex align-items-center justify-content-between">
                     <div class="d-flex align-items-center">
                       <span class="ks-funfact-icon mds-funfact-icon"><i class="fal fa-bullhorn" aria-hidden="true"></i></span>
-                      <p class="ks-funfact-number mb-0"><span class="mds-stat-prefix">₹</span><i class="purecounter" data-purecounter-duration="1" data-purecounter-end="10">0</i><span class="mds-stat-suffix">L+</span></p>
+                      <p class="ks-funfact-number mb-0"><span class="mds-stat-prefix">₹</span><i class="purecounter" data-purecounter-duration="1" data-purecounter-end="10">10</i><span class="mds-stat-suffix">L+</span></p>
                     </div>
                     <span>Meta Ad Spend Managed</span>
                   </div>
@@ -507,7 +490,7 @@
                   <div class="ks-funfact-item d-flex align-items-center justify-content-between">
                     <div class="d-flex align-items-center">
                       <span class="ks-funfact-icon mds-funfact-icon"><i class="fal fa-calendar-check" aria-hidden="true"></i></span>
-                      <p class="ks-funfact-number mb-0"><i class="purecounter" data-purecounter-duration="1" data-purecounter-end="3">0</i><span class="mds-stat-suffix">+</span></p>
+                      <p class="ks-funfact-number mb-0"><i class="purecounter" data-purecounter-duration="1" data-purecounter-end="3">3</i><span class="mds-stat-suffix">+</span></p>
                     </div>
                     <span>Years of Growth (since 2023)</span>
                   </div>
@@ -520,6 +503,37 @@
       <!-- funfact-area-end -->
 
 
+      <!-- our-work-start: headline result, links to the full case study on service-meta-ads.html#result -->
+      <section class="mds-work" aria-labelledby="work-heading">
+        <div class="container">
+          <div class="mds-tm-head mds-work-head">
+            <div>
+              <span class="ks-section-subtitle">Our work</span>
+              <h2 id="work-heading">See our work</h2>
+            </div>
+            <div class="mds-work-intro">
+              <p>Real campaigns, real numbers. Here&rsquo;s one e-commerce result we&rsquo;re proud of.</p>
+              <a class="mds-rec-more" href="case-studies.html">All case studies <i class="fal fa-arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </div>
+          <a class="mds-work-card" href="service-meta-ads.html#result">
+            <div class="mds-work-copy">
+              <span class="mds-work-tag"><i class="fal fa-shopping-bag" aria-hidden="true"></i> E-commerce brand &middot; Meta Ads</span>
+              <h3>8.1x return on ad spend in 38 days</h3>
+              <p>A sales campaign for an online store: every &#8377;1 spent on ads brought back &#8377;8 in sales.</p>
+              <span class="mds-work-btn">Read the case study <i class="fal fa-arrow-up-right" aria-hidden="true"></i></span>
+            </div>
+            <ul class="mds-work-stats">
+              <li class="is-key"><strong>&#8377;1,91,308</strong><span>Total sales</span></li>
+              <li><strong>&#8377;23,685</strong><span>Ad spend</span></li>
+              <li class="is-key"><strong>8.1x</strong><span>Return on ad spend</span></li>
+              <li><strong>78</strong><span>Orders in 38 days</span></li>
+            </ul>
+          </a>
+        </div>
+      </section>
+      <!-- our-work-end -->
+
       <!-- testimonials-area-start -->
       <!-- Video testimonials (Wistia). The player scripts are loaded by js/mds-video.js
            only when this section is near the screen. To add a video, copy a .mds-vt-card
@@ -530,31 +544,37 @@
             <h2 id="tm-heading">What clients say</h2>
             <p>Real words from a few of the 70+ businesses we have worked with since 2023.</p>
           </div>
-          <div class="mds-vt-grid" data-wistia-ids="tl3nnoxcjd x2ed0g59yw 4vu17yp881">
+          <div class="mds-vt-grid" data-wistia-ids="tl3nnoxcjd x2ed0g59yw 4vu17yp881 mneywcqhj7">
             <figure class="mds-vt-card">
               <div class="mds-vt-frame">
                 <wistia-player media-id="tl3nnoxcjd" aspect="0.5625" style="background-image:url('https://fast.wistia.com/embed/medias/tl3nnoxcjd/swatch')"></wistia-player>
               </div>
-              <figcaption><span class="mds-vt-num">01</span> Client story</figcaption>
+              <figcaption><span class="mds-vt-num">01</span><span class="mds-vt-who"><b>Mr. Ram</b><small>Client testimonial</small></span></figcaption>
             </figure>
             <figure class="mds-vt-card">
               <div class="mds-vt-frame">
                 <wistia-player media-id="x2ed0g59yw" aspect="0.5625" style="background-image:url('https://fast.wistia.com/embed/medias/x2ed0g59yw/swatch')"></wistia-player>
               </div>
-              <figcaption><span class="mds-vt-num">02</span> Client story</figcaption>
+              <figcaption><span class="mds-vt-num">02</span><span class="mds-vt-who"><b>Oviyam Developers</b><small>Client testimonial</small></span></figcaption>
             </figure>
             <figure class="mds-vt-card">
               <div class="mds-vt-frame">
                 <wistia-player media-id="4vu17yp881" aspect="0.5625" style="background-image:url('https://fast.wistia.com/embed/medias/4vu17yp881/swatch')"></wistia-player>
               </div>
-              <figcaption><span class="mds-vt-num">03</span> Client story</figcaption>
+              <figcaption><span class="mds-vt-num">03</span><span class="mds-vt-who"><b>Mr. Thirunavukarasu</b><small>Co-ordinator, Nips Institute</small></span></figcaption>
             </figure>
-            <a class="mds-vt-card mds-vt-cta" href="page-contact.html" data-mds-book>
-              <span class="mds-vt-cta-icon" aria-hidden="true"><i class="fal fa-play"></i></span>
-              <strong>Your story could be next</strong>
-              <span>Book a free discovery call and let&rsquo;s plan your growth.</span>
-              <span class="mds-vt-cta-btn">Book a call <i class="fal fa-arrow-up-right" aria-hidden="true"></i></span>
-            </a>
+            <figure class="mds-vt-card">
+              <div class="mds-vt-frame">
+                <wistia-player media-id="mneywcqhj7" aspect="0.5625" style="background-image:url('https://fast.wistia.com/embed/medias/mneywcqhj7/swatch')"></wistia-player>
+              </div>
+              <figcaption><span class="mds-vt-num">04</span><span class="mds-vt-who"><b>Mr. Arunkumar Bharathi</b><small>Client testimonial</small></span></figcaption>
+            </figure>
+          </div>
+          <!-- Google reviews (Trustindex widget). The loader draws the widget where this script sits;
+               change the widget's look/filters in the Trustindex dashboard, not here. -->
+          <div class="mds-greviews">
+            <h3 class="mds-greviews-title">Reviews on Google</h3>
+            <script defer async src='https://cdn.trustindex.io/loader.js?ba0812e878f9197cb926510535c'></script>
           </div>
         </div>
       </section>
@@ -565,7 +585,7 @@
         <div class="container">
           <div class="mds-tmx-head">
             <div>
-              <span class="mds-tmx-eyebrow">[ Our team ]</span>
+              <span class="mds-tmx-eyebrow">Our team</span>
               <h2 id="tmx-heading">Meet the people<br> behind Manidhi</h2>
             </div>
             <div class="mds-tmx-intro">
@@ -579,13 +599,13 @@
                 <img src="images/mds/team-cut-raji.webp" width="560" height="696" alt="Rajeswari Kumaravel (Raji), Founder &amp; Digital Marketing Strategist" loading="lazy">
               </div>
               <div class="mds-tmx-meta">
-                <div><h3>Rajeswari Kumaravel</h3><p>Founder &amp; Strategist</p></div>
+                <div><h3>Rajeswari Kumaravel</h3><p>Founder &amp; Digital Marketing Strategist</p></div>
                 <a class="mds-tmx-link" href="https://www.linkedin.com/in/manidhidigitalmarketingagency" target="_blank" rel="noopener" aria-label="Rajeswari Kumaravel (Raji) on LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
               </div>
             </article>
             <article class="mds-tmx-card">
               <div class="mds-tmx-photo">
-                <img src="images/mds/team-cut-keerthana.webp" width="560" height="661" alt="Keerthana, Sales Executive" loading="lazy">
+                <img src="images/mds/team-cut-keerthana.webp" width="560" height="686" alt="Keerthana, Sales Executive" loading="lazy">
               </div>
               <div class="mds-tmx-meta">
                 <div><h3>Keerthana</h3><p>Sales Executive</p></div>
@@ -594,11 +614,20 @@
             </article>
             <article class="mds-tmx-card">
               <div class="mds-tmx-photo">
-                <img src="images/mds/team-cut-iswarya.webp" width="560" height="686" alt="Iswarya P, Digital Marketing Executive" loading="lazy">
+                <img src="images/mds/team-cut-iswarya.webp" width="560" height="661" alt="Iswarya P, Digital Marketing Executive" loading="lazy">
               </div>
               <div class="mds-tmx-meta">
                 <div><h3>Iswarya P</h3><p>Digital Marketing Executive</p></div>
                 <a class="mds-tmx-link" href="https://www.linkedin.com/in/iswarya97" target="_blank" rel="noopener" aria-label="Iswarya P on LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+              </div>
+            </article>
+            <article class="mds-tmx-card">
+              <div class="mds-tmx-photo">
+                <img src="images/mds/team-cut-suganthi.webp" width="560" height="680" alt="Suganthi M, Team Member" loading="lazy">
+              </div>
+              <div class="mds-tmx-meta">
+                <div><h3>Suganthi M</h3><p>Team Member</p></div>
+                <a class="mds-tmx-link" href="page-team.html" aria-label="More about Suganthi M"><i class="fal fa-arrow-up-right" aria-hidden="true"></i></a>
               </div>
             </article>
             <article class="mds-tmx-card">
@@ -624,6 +653,51 @@
       </section>
       <!-- team-area-end -->
 
+      <!-- recognition-area-start (photos shared with the About page) -->
+      <section class="mds-rec" aria-labelledby="rec-heading">
+        <div class="container">
+          <div class="mds-tm-head mds-rec-head">
+            <div>
+              <span class="mds-rec-eyebrow">Recognition</span>
+              <h2 id="rec-heading">Recognised on stage</h2>
+            </div>
+            <div class="mds-rec-intro">
+              <p>Awards and speaking invitations from Tamil Nadu&rsquo;s digital business community.</p>
+              <a class="mds-rec-more" href="page-about.html#recognition">See all recognition <i class="fal fa-arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </div>
+          <div class="mds-rec-bento">
+            <figure class="mds-rec-feature">
+              <img src="images/about/award-10l-champion.webp" width="1100" height="733" loading="lazy" alt="Rajeswari Kumaravel on stage at the ₹10,00,000 Champion recognition by Social Eagle, TN Digital Summit 2025">
+              <span class="mds-rec-badge"><i class="fas fa-star" aria-hidden="true"></i> Featured &middot; 2025</span>
+              <figcaption>
+                <span class="mds-rec-kicker">10L Achiever Award &middot; Social Eagle</span>
+                <strong>&#8377;10,00,000 Champion</strong>
+                <span class="mds-rec-where"><i class="fal fa-map-marker-alt" aria-hidden="true"></i> Tamil Nadu&rsquo;s Biggest Digital Summit 2025</span>
+              </figcaption>
+            </figure>
+            <ul class="mds-rec-list">
+              <li class="mds-rec-item">
+                <img src="images/about/award-speaker-tn-summit.webp" width="1066" height="711" loading="lazy" alt="Rajeswari Kumaravel receiving a framed speaker recognition from Social Eagle at Tamil Nadu Digital Summit 2025">
+                <div><span class="mds-rec-year">2025</span><strong>Speaker Recognition</strong><span>Honoured by Social Eagle at TN Digital Summit</span></div>
+                <i class="fal fa-microphone-alt mds-rec-ico" aria-hidden="true"></i>
+              </li>
+              <li class="mds-rec-item">
+                <img src="images/about/award-sangamam.webp" width="780" height="520" loading="lazy" alt="Rajeswari Kumaravel receiving a trophy on stage at Digitall Sangamam 2025" style="object-position:45% 50%">
+                <div><span class="mds-rec-year">2025</span><strong>Honoured on Stage</strong><span>Trophy presentation at Digitall Sangamam</span></div>
+                <i class="fal fa-trophy mds-rec-ico" aria-hidden="true"></i>
+              </li>
+              <li class="mds-rec-item">
+                <img src="images/about/award-convocation.webp" width="1200" height="800" loading="lazy" alt="Rajeswari Kumaravel receiving her Digital Marketing &amp; AI certificate at the Social Eagle Convocation Day, Chennai, 2024">
+                <div><span class="mds-rec-year">2024</span><strong>Digital Marketing &amp; AI Certified</strong><span>Social Eagle Convocation Day, Chennai</span></div>
+                <i class="fal fa-certificate mds-rec-ico" aria-hidden="true"></i>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <!-- recognition-area-end -->
+
 
       <!-- blog-area-start -->
       <div class="ks-blog-area ks-blog-mlr mds-home-blog">
@@ -631,7 +705,7 @@
           <div class="row">
             <div class="col-12">
               <div class="ks-section-title-wrap text-center mb-50">
-                <span class="ks-section-subtitle"><i>//</i> from our blog</span>
+                <span class="ks-section-subtitle">from our blog</span>
                 <h2 class="ks-section-title">Practical Guides for <br> Growing Your Business</h2>
               </div>
             </div>
@@ -642,7 +716,7 @@
           <a href="blog-instagram-likes-not-customers.html">
             <div class="mds-bx-thumb"><img src="images/blog/blog-instagram-card.webp" width="800" height="550" alt="" loading="lazy"></div>
             <div class="mds-bx-card-body">
-              <p class="mds-bx-meta"><span class="mds-bx-cat">Social Media Strategy</span><span>5 min read</span></p>
+              <p class="mds-bx-meta"><span class="mds-bx-cat">Social Media Strategy</span> <span>5 min read</span></p>
               <h3>Why Instagram Gets Likes but Not Customers: Positioning and Content That Attracts Buyers</h3>
               <p class="mds-bx-excerpt">Likes feel good, but they don&#x27;t pay salaries. Here&#x27;s how clear positioning and buyer-focused content turn an active Instagram page into a source of enquiries.</p>
               <span class="mds-bx-read">Read article <span aria-hidden="true">&rarr;</span></span>
@@ -653,7 +727,7 @@
           <a href="blog-meta-ads-300-per-day.html">
             <div class="mds-bx-thumb"><img src="images/blog/blog-meta-ads-card.webp" width="800" height="550" alt="" loading="lazy"></div>
             <div class="mds-bx-card-body">
-              <p class="mds-bx-meta"><span class="mds-bx-cat">Meta Ads</span><span>5 min read</span></p>
+              <p class="mds-bx-meta"><span class="mds-bx-cat">Meta Ads</span> <span>5 min read</span></p>
               <h3>How to Start Meta Ads with ₹300/Day: A Practical Enquiry-Focused Setup</h3>
               <p class="mds-bx-excerpt">A small daily budget can still teach you a lot. Here&#x27;s a simple, enquiry-focused way to set up your first Facebook and Instagram campaign without wasting money.</p>
               <span class="mds-bx-read">Read article <span aria-hidden="true">&rarr;</span></span>
@@ -664,7 +738,7 @@
           <a href="blog-reply-to-enquiries-quickly.html">
             <div class="mds-bx-thumb"><img src="images/blog/blog-enquiries-card.webp" width="800" height="550" alt="" loading="lazy"></div>
             <div class="mds-bx-card-body">
-              <p class="mds-bx-meta"><span class="mds-bx-cat">Lead Generation</span><span>5 min read</span></p>
+              <p class="mds-bx-meta"><span class="mds-bx-cat">Lead Generation</span> <span>5 min read</span></p>
               <h3>Why You Must Reply to New Enquiries Quickly: Lead Qualification and Follow-Up</h3>
               <p class="mds-bx-excerpt">Generating enquiries is only half the job. A simple follow-up and qualification process helps more of the leads you pay for turn into real customers.</p>
               <span class="mds-bx-read">Read article <span aria-hidden="true">&rarr;</span></span>
@@ -673,7 +747,7 @@
         </article>
       </div>
           </div>
-          <div class="text-center mt-50"><a class="ks-btn-black blue-bg" href="blog.html"><span><span class="text-1">Read our blog</span><span class="text-2">Read our blog</span></span><i><svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10.0035 3.90804L1.41153 12.5L0 11.0885L8.59097 2.49651H1.01922V0.5H12V11.4808H10.0035V3.90804Z" fill="currentColor"></path></svg><svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10.0035 3.90804L1.41153 12.5L0 11.0885L8.59097 2.49651H1.01922V0.5H12V11.4808H10.0035V3.90804Z" fill="currentColor"></path></svg></i></a></div>
+          <div class="text-center mt-50"><a class="ks-btn-black blue-bg" href="blog.html"><span><span class="text-1">Read our blog</span><span class="text-2" data-label="Read our blog" aria-hidden="true"></span></span><i><svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10.0035 3.90804L1.41153 12.5L0 11.0885L8.59097 2.49651H1.01922V0.5H12V11.4808H10.0035V3.90804Z" fill="currentColor"></path></svg><svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10.0035 3.90804L1.41153 12.5L0 11.0885L8.59097 2.49651H1.01922V0.5H12V11.4808H10.0035V3.90804Z" fill="currentColor"></path></svg></i></a></div>
         </div>
       </div>
       <!-- blog-area-end -->
@@ -687,7 +761,7 @@
             <div class="col-xl-10">
               <div class="ks-cta-wrap d-flex justify-content-between align-items-center">
                 <h2 class="ks-cta-title text-white mb-0">Clarity Drives Strategy — <br> Let’s Talk About Your Growth</h2>
-                <a class="ks-btn-black yellow-bg" href="page-quote.html"><span><span class="text-1">Book a Consultation</span><span class="text-2">Book a Consultation</span></span><i><svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10.0035 3.90804L1.41153 12.5L0 11.0885L8.59097 2.49651H1.01922V0.5H12V11.4808H10.0035V3.90804Z" fill="currentColor"></path></svg><svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10.0035 3.90804L1.41153 12.5L0 11.0885L8.59097 2.49651H1.01922V0.5H12V11.4808H10.0035V3.90804Z" fill="currentColor"></path></svg></i></a>
+                <a class="ks-btn-black yellow-bg" href="page-quote.html"><span><span class="text-1">Book a Consultation</span><span class="text-2" data-label="Book a Consultation" aria-hidden="true"></span></span><i><svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10.0035 3.90804L1.41153 12.5L0 11.0885L8.59097 2.49651H1.01922V0.5H12V11.4808H10.0035V3.90804Z" fill="currentColor"></path></svg><svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10.0035 3.90804L1.41153 12.5L0 11.0885L8.59097 2.49651H1.01922V0.5H12V11.4808H10.0035V3.90804Z" fill="currentColor"></path></svg></i></a>
               </div>
             </div>
           </div>
@@ -708,14 +782,21 @@
               <p>Manidhi Digital Solutions helps businesses build a stronger online presence, generate quality enquiries and improve sales follow-up — with a clear strategy behind every step.</p>
             </div>
             <div class="mds-ft-news">
-              <h3 class="mds-ft-news-title">Subscribe to Our Newsletter</h3>
-              <form class="mds-form mds-ft-form" novalidate aria-label="Newsletter signup">
-                <input type="hidden" name="form_type" value="Newsletter subscription">
+              <!-- Free checklist lead form. TODO: final checklist name + PDF link from the client
+                   (the thank-you text is in data-success). -->
+              <h3 class="mds-ft-news-title">Get our free Digital Growth Checklist</h3>
+              <p class="mds-ft-news-sub">Share your details and we&rsquo;ll send the checklist to your WhatsApp and email.</p>
+              <form class="mds-form mds-ft-form mds-ft-form--checklist" novalidate aria-label="Free checklist download" data-success="Thank you! Your free checklist is on its way to your WhatsApp and email.">
+                <input type="hidden" name="form_type" value="Free checklist download">
+                <label class="visually-hidden" for="ft-name">Your name</label>
+                <input id="ft-name" name="name" type="text" placeholder="Your name" autocomplete="name" required>
+                <label class="visually-hidden" for="ft-whatsapp">WhatsApp number</label>
+                <input id="ft-whatsapp" name="whatsapp" type="tel" placeholder="WhatsApp number" autocomplete="tel" inputmode="tel" pattern="\+?[0-9 \-]{10,16}" title="Enter a valid phone number, e.g. +91 90801 98927" required>
                 <label class="visually-hidden" for="ft-email">Email address</label>
-                <input id="ft-email" name="email" type="email" placeholder="Enter your email" autocomplete="email" required>
-                <button type="submit">Subscribe <i class="fal fa-arrow-up-right" aria-hidden="true"></i></button>
+                <input id="ft-email" name="email" type="email" placeholder="Email address" autocomplete="email" required>
+                <button type="submit">Get the free checklist <i class="fal fa-arrow-up-right" aria-hidden="true"></i></button>
               </form>
-              <p class="mds-ft-news-note">No spam. Just practical growth tips. See our <a href="page-privacy-policy.html">Privacy Policy</a>.</p>
+              <p class="mds-ft-news-note">We only use your details to send the checklist and occasional growth tips. See our <a href="page-privacy-policy.html">Privacy Policy</a>.</p>
             </div>
           </div>
 
@@ -806,11 +887,11 @@
 <script src="js/magnific-popup.js"></script>
 <script src="js/swiper.min.js"></script>
 <script src="js/slider-int.js"></script>
-<script src="js/script.js?v=20261129f"></script>
-<script src="js/mds-forms.js?v=20261129e"></script>
-<script src="js/mds-bot.js?v=20261130c"></script>
+<script src="js/script.js?v=20261205b"></script>
+<script src="js/mds-forms.js?v=20261205b"></script>
+<script src="js/mds-bot.js?v=20261205a"></script>
 <script src="js/mds-cal.js?v=20261130a"></script>
-<script src="js/mds-video.js?v=20261130a"></script>
+<script src="js/mds-video.js?v=20261205a"></script>
 <script src="js/mds-compare.js"></script>
 
 </body>

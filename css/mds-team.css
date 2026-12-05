@@ -21,15 +21,7 @@
   gap: 24px 60px;
   margin-bottom: 70px;
 }
-.mds-tmx-eyebrow {
-  display: inline-block;
-  margin-bottom: 18px;
-  font-size: 14px;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--h-gold);
-}
+/* .mds-tmx-eyebrow: shared eyebrow style in mds-custom.css */
 .mds-tmx-head h2 {
   margin: 0;
   font-size: clamp(40px, 5.2vw, 76px);
@@ -174,6 +166,20 @@
 @media (min-width: 992px) and (max-width: 1199.98px) {
   .mds-tmx-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .mds-tmx-card:nth-child(n) { margin-top: 0; }
+}
+/* six team members: 3 x 2 on laptops, one row of 6 on wide screens */
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+  .mds-tmx-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+  .mds-tmx-card:nth-child(n) { margin-top: 0; }
+  .mds-tmx-meta h3 { font-size: 19px; }
+  .mds-tmx-meta p { font-size: 14.5px; }
+}
+@media (min-width: 1400px) {
+  .mds-tmx-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px; }
+  .mds-tmx-meta { padding: 12px 8px 18px; gap: 8px; }
+  .mds-tmx-meta h3 { font-size: 16px; }
+  .mds-tmx-meta p { font-size: 13px; }
+  .mds-tmx-link { flex-basis: 30px; width: 30px; height: 30px; font-size: 13px; }
 }
 /* odd one out on 2-column layouts: centre the last card */
 @media (max-width: 991.98px) {

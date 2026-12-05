@@ -1,1 +1,4 @@
 .DS_Store
+
+# raw photo uploads (web-ready copies live in images/about and images/mds)
+images/dasd/

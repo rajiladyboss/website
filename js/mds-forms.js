@@ -13,7 +13,7 @@
 (function () {
   "use strict";
 
-  var WEB3FORMS_ACCESS_KEY = "YOUR_WEB3FORMS_ACCESS_KEY";
+  var WEB3FORMS_ACCESS_KEY = "26d3d452-aa2f-4e3e-8a5e-3217d20c99b1";
   var ENDPOINT = "https://api.web3forms.com/submit";
   var WHATSAPP_URL = "https://wa.me/919080198927";
   // shared with the chat assistant (js/mds-bot.js) so the key lives in one place
@@ -106,6 +106,10 @@
         payload[key] = value;
       });
       payload.botcheck = form.querySelector('input[name="botcheck"]').checked;
+      // subject line says which form it came from, e.g. "Consultation request – Priya | MDS website"
+      var kind = payload.form_type || "Website enquiry";
+      payload.subject = kind + (payload.name ? " – " + payload.name : "") + " | MDS website";
+      payload.page = window.location.href;
 
       setBusy(button, true);
       statusBox(form).hidden = true;
@@ -122,7 +126,8 @@
         })
         .then(function () {
           form.reset();
-          showStatus(form, "success", SUCCESS_MESSAGE);
+          // a form can set its own thank-you text with data-success (e.g. the footer checklist form)
+          showStatus(form, "success", form.getAttribute("data-success") || SUCCESS_MESSAGE);
         })
         .catch(function () {
           showStatus(form, "error", ERROR_HTML);

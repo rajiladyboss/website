@@ -25,6 +25,28 @@
     });
   }
 
+  // ScrollSmoother measures the page once; re-measure when the players arrive
+  // or the section changes height, so scrolling past it never jumps/stretches.
+  var t;
+  function refresh() {
+    clearTimeout(t);
+    t = setTimeout(function () { if (window.ScrollTrigger) window.ScrollTrigger.refresh(); }, 150);
+  }
+  if (window.customElements && customElements.whenDefined) {
+    customElements.whenDefined("wistia-player").then(function () { refresh(); setTimeout(refresh, 1500); });
+  }
+  if ("ResizeObserver" in window) {
+    var last = {};
+    var ro = new ResizeObserver(function (entries) {
+      entries.forEach(function (e, i) {
+        var h = Math.round(e.contentRect.height);
+        if (last[i] !== undefined && last[i] !== h) refresh();
+        last[i] = h;
+      });
+    });
+    [].forEach.call(blocks, function (b) { ro.observe(b); });
+  }
+
   [].forEach.call(blocks, function (block) {
     if (!("IntersectionObserver" in window)) { load(block); return; }
     var io = new IntersectionObserver(function (entries) {

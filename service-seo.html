@@ -33,7 +33,7 @@
 <!-- Stylesheets -->
 <link href="css/bootstrap.min.css" rel="stylesheet">
 <link href="css/style.css" rel="stylesheet">
-<link href="css/mds-custom.css?v=20261130k" rel="stylesheet">
+<link href="css/mds-custom.css?v=20261205g" rel="stylesheet">
 <link href="css/mds-service.css?v=20261130a" rel="stylesheet">
 
 <!-- Favicon -->
@@ -64,6 +64,14 @@
   fbq('track', 'PageView');
 </script>
 -->
+<!-- Microsoft Clarity (heatmaps + session recordings), project zo4dovhxih -->
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zo4dovhxih");
+</script>
 </head>
 
 <body class="mds-svx">
@@ -78,6 +86,7 @@
       <div class="mds-pre-bar"><i></i></div>
     </div>
   </div>
+  <script>try{if(sessionStorage.getItem("mdsPre"))document.querySelector(".mds-pre").remove();sessionStorage.setItem("mdsPre","1")}catch(e){}</script>
 
   <!-- Main Header-->
   <header class="main-header header-style-eight inner-page">
@@ -95,13 +104,7 @@
             <nav class="nav main-menu" aria-label="Main">
               <ul class="navigation ms-auto">
                 <li><a href="index.html">Home</a></li>
-                <li class="dropdown"><a href="page-about.html">About</a>
-                  <ul>
-                    <li><a href="page-about.html">About Us</a></li>
-                    <li><a href="page-faq.html">FAQ</a></li>
-                    <li><a href="page-careers.html">Careers</a></li>
-                  </ul>
-                </li>
+                <li><a href="page-about.html">About</a></li>
                 <li class="dropdown current"><a href="page-services.html">Services</a>
                   <ul>
                     <li><a href="page-services.html">All Services</a></li>
@@ -115,6 +118,7 @@
                 </li>
                 <li><a href="page-industries.html">Industries</a></li>
                 <li><a href="blog.html">Blog</a></li>
+                <li><a href="page-careers.html">Careers</a></li>
                 <li><a href="page-contact.html">Contact</a></li>
               </ul>
             </nav>
@@ -127,7 +131,7 @@
               <a class="ks-btn-black yellow-bg mds-header-cta" href="page-quote.html">
                 <span>
                   <span class="text-1">Book a Consultation</span>
-                  <span class="text-2">Book a Consultation</span>
+                  <span class="text-2" data-label="Book a Consultation" aria-hidden="true"></span>
                 </span>
                 <i>
                   <svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10.0035 3.90804L1.41153 12.5L0 11.0885L8.59097 2.49651H1.01922V0.5H12V11.4808H10.0035V3.90804Z" fill="currentColor"></path></svg>
@@ -261,7 +265,7 @@
       </div>
       <div>
         <p>Our SEO services help businesses in Gummidipoondi, Chennai, Tiruvallur, Red Hills and across Tamil Nadu show up when people search for what they offer — on Google Search and Google Maps.</p>
-        <a class="ks-btn-black yellow-bg" href="page-quote.html"><span><span class="text-1">Book a Consultation</span><span class="text-2">Book a Consultation</span></span><i><svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10.0035 3.90804L1.41153 12.5L0 11.0885L8.59097 2.49651H1.01922V0.5H12V11.4808H10.0035V3.90804Z" fill="currentColor"></path></svg><svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10.0035 3.90804L1.41153 12.5L0 11.0885L8.59097 2.49651H1.01922V0.5H12V11.4808H10.0035V3.90804Z" fill="currentColor"></path></svg></i></a>
+        <a class="ks-btn-black yellow-bg" href="page-quote.html"><span><span class="text-1">Book a Consultation</span><span class="text-2" data-label="Book a Consultation" aria-hidden="true"></span></span><i><svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10.0035 3.90804L1.41153 12.5L0 11.0885L8.59097 2.49651H1.01922V0.5H12V11.4808H10.0035V3.90804Z" fill="currentColor"></path></svg><svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10.0035 3.90804L1.41153 12.5L0 11.0885L8.59097 2.49651H1.01922V0.5H12V11.4808H10.0035V3.90804Z" fill="currentColor"></path></svg></i></a>
       </div>
     </div>
   </div>
@@ -381,7 +385,7 @@
             <img src="images/services/side-cta.webp" width="800" height="1000" alt="" loading="lazy">
             <h3>Let's grow your business together</h3>
             <p>Tell us about your goals and we'll suggest practical next steps — no pressure, no jargon.</p>
-            <div><a class="ks-btn-black yellow-bg" href="page-quote.html"><span><span class="text-1">Book a Consultation</span><span class="text-2">Book a Consultation</span></span><i><svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10.0035 3.90804L1.41153 12.5L0 11.0885L8.59097 2.49651H1.01922V0.5H12V11.4808H10.0035V3.90804Z" fill="currentColor"></path></svg><svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10.0035 3.90804L1.41153 12.5L0 11.0885L8.59097 2.49651H1.01922V0.5H12V11.4808H10.0035V3.90804Z" fill="currentColor"></path></svg></i></a></div>
+            <div><a class="ks-btn-black yellow-bg" href="page-quote.html"><span><span class="text-1">Book a Consultation</span><span class="text-2" data-label="Book a Consultation" aria-hidden="true"></span></span><i><svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10.0035 3.90804L1.41153 12.5L0 11.0885L8.59097 2.49651H1.01922V0.5H12V11.4808H10.0035V3.90804Z" fill="currentColor"></path></svg><svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M10.0035 3.90804L1.41153 12.5L0 11.0885L8.59097 2.49651H1.01922V0.5H12V11.4808H10.0035V3.90804Z" fill="currentColor"></path></svg></i></a></div>
           </div>
           <div class="svx-side-card">
             <ul class="svx-side-contact">
@@ -402,7 +406,7 @@
       <div class="svx-proof-top">
         <div class="svx-stats">
           <div class="svx-stats-head">
-            <div class="svx-avatars" aria-hidden="true"><img src="images/mds/client-avatar-1.webp" alt="" width="50" height="50" loading="lazy"><img src="images/mds/client-avatar-2.webp" alt="" width="50" height="50" loading="lazy"><img src="images/mds/client-avatar-3.webp" alt="" width="50" height="50" loading="lazy"><img src="images/mds/client-avatar-4.webp" alt="" width="50" height="50" loading="lazy"></div>
+            <div class="svx-avatars" aria-hidden="true"><img src="images/clients/sri-meenakshi-catering-sq.webp" alt="" width="50" height="50" loading="lazy"><img src="images/clients/bmt-vilakku-thiri-sq.webp" alt="" width="50" height="50" loading="lazy"><img src="images/clients/pks-sq.webp" alt="" width="50" height="50" loading="lazy"><img src="images/clients/print2pack-sq.webp" alt="" width="50" height="50" loading="lazy"></div>
             <strong>70+ happy<br>clients</strong>
           </div>
           <div class="svx-stat-row">
@@ -419,20 +423,20 @@
         </div>
       </div>
       <div class="svx-quotes">
-          <figure class="svx-quote" data-placeholder="true">
+          <figure class="svx-quote">
             <div class="svx-stars" aria-label="5 out of 5 stars">★★★★★</div>
-            <figcaption><span class="svx-quote-av" aria-hidden="true">C1</span><span><strong>[Client name]</strong><span>[Role, Business name]</span></span></figcaption>
-            <blockquote>“[Replace with a real client quote about the result they got and what working with Manidhi was like.]”</blockquote>
+            <figcaption><span class="svx-quote-av" aria-hidden="true">SM</span><span><strong>Sangeetha Manoj</strong><span><i class="fab fa-google" aria-hidden="true"></i> Google review</span></span></figcaption>
+            <blockquote>&ldquo;I had the pleasure of working with the Manidhi team for our digital marketing needs, and I am thoroughly impressed with their expertise and results-driven approach. Their professionalism, creativity, and passion for what they do make them an invaluable asset to any business.&rdquo;</blockquote>
           </figure>
-          <figure class="svx-quote" data-placeholder="true">
+          <figure class="svx-quote">
             <div class="svx-stars" aria-label="5 out of 5 stars">★★★★★</div>
-            <figcaption><span class="svx-quote-av" aria-hidden="true">C2</span><span><strong>[Client name]</strong><span>[Role, Business name]</span></span></figcaption>
-            <blockquote>“[Short real quote about how we understood their business and kept them informed.]”</blockquote>
+            <figcaption><span class="svx-quote-av" aria-hidden="true">LL</span><span><strong>Lakshmi Lachi</strong><span><i class="fab fa-google" aria-hidden="true"></i> Google review</span></span></figcaption>
+            <blockquote>&ldquo;I got good quality leads for my business through Meta ads. My business online presence goes to next level because of their well versed strategies. Rajeswari provides me more value than money. I always recommend them to my friends as well.&rdquo;</blockquote>
           </figure>
-          <figure class="svx-quote" data-placeholder="true">
+          <figure class="svx-quote">
             <div class="svx-stars" aria-label="5 out of 5 stars">★★★★★</div>
-            <figcaption><span class="svx-quote-av" aria-hidden="true">C3</span><span><strong>[Client name]</strong><span>[Role, Business name]</span></span></figcaption>
-            <blockquote>“[Short real quote about the leads, enquiries or growth they saw after working with us.]”</blockquote>
+            <figcaption><span class="svx-quote-av" aria-hidden="true">AK</span><span><strong>Ati kollectionz</strong><span><i class="fab fa-google" aria-hidden="true"></i> Google review</span></span></figcaption>
+            <blockquote>&ldquo;Rajeshwari (Manidhi digital agency) really helped and guided a lot for the website development and running Meta ads. I am so glad and grateful for having them in my business journey.&rdquo;</blockquote>
           </figure>
       </div>
     </div>
@@ -450,14 +454,21 @@
               <p>Manidhi Digital Solutions helps businesses build a stronger online presence, generate quality enquiries and improve sales follow-up — with a clear strategy behind every step.</p>
             </div>
             <div class="mds-ft-news">
-              <h3 class="mds-ft-news-title">Subscribe to Our Newsletter</h3>
-              <form class="mds-form mds-ft-form" novalidate aria-label="Newsletter signup">
-                <input type="hidden" name="form_type" value="Newsletter subscription">
+              <!-- Free checklist lead form. TODO: final checklist name + PDF link from the client
+                   (the thank-you text is in data-success). -->
+              <h3 class="mds-ft-news-title">Get our free Digital Growth Checklist</h3>
+              <p class="mds-ft-news-sub">Share your details and we&rsquo;ll send the checklist to your WhatsApp and email.</p>
+              <form class="mds-form mds-ft-form mds-ft-form--checklist" novalidate aria-label="Free checklist download" data-success="Thank you! Your free checklist is on its way to your WhatsApp and email.">
+                <input type="hidden" name="form_type" value="Free checklist download">
+                <label class="visually-hidden" for="ft-name">Your name</label>
+                <input id="ft-name" name="name" type="text" placeholder="Your name" autocomplete="name" required>
+                <label class="visually-hidden" for="ft-whatsapp">WhatsApp number</label>
+                <input id="ft-whatsapp" name="whatsapp" type="tel" placeholder="WhatsApp number" autocomplete="tel" inputmode="tel" pattern="\+?[0-9 \-]{10,16}" title="Enter a valid phone number, e.g. +91 90801 98927" required>
                 <label class="visually-hidden" for="ft-email">Email address</label>
-                <input id="ft-email" name="email" type="email" placeholder="Enter your email" autocomplete="email" required>
-                <button type="submit">Subscribe <i class="fal fa-arrow-up-right" aria-hidden="true"></i></button>
+                <input id="ft-email" name="email" type="email" placeholder="Email address" autocomplete="email" required>
+                <button type="submit">Get the free checklist <i class="fal fa-arrow-up-right" aria-hidden="true"></i></button>
               </form>
-              <p class="mds-ft-news-note">No spam. Just practical growth tips. See our <a href="page-privacy-policy.html">Privacy Policy</a>.</p>
+              <p class="mds-ft-news-note">We only use your details to send the checklist and occasional growth tips. See our <a href="page-privacy-policy.html">Privacy Policy</a>.</p>
             </div>
           </div>
 
@@ -546,9 +557,9 @@
 <script src="js/magnific-popup.js"></script>
 <script src="js/swiper.min.js"></script>
 <script src="js/slider-int.js"></script>
-<script src="js/script.js?v=20261129f"></script>
-<script src="js/mds-forms.js?v=20261129e"></script>
-<script src="js/mds-bot.js?v=20261130c"></script>
+<script src="js/script.js?v=20261205b"></script>
+<script src="js/mds-forms.js?v=20261205b"></script>
+<script src="js/mds-bot.js?v=20261205a"></script>
 <script src="js/mds-cal.js?v=20261130a"></script>
 </body>
 
