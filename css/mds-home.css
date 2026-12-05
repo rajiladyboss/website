@@ -1504,7 +1504,7 @@
 .mds-clients-group li:hover { transform: translateY(-3px); border-color: rgba(232, 69, 156, .35); box-shadow: 0 16px 34px rgba(58, 0, 87, .12); }
 .mds-clients-group img { display: block; width: auto; height: auto; max-height: 58px; max-width: 170px; }
 @media (prefers-reduced-motion: no-preference) {
-  .mds-clients-track { animation: mdsClients 32s linear infinite; }
+  .mds-clients-track { animation: mdsClients 46s linear infinite; }
   .mds-clients-viewport:hover .mds-clients-track { animation-play-state: paused; }
 }
 @keyframes mdsClients { to { transform: translateX(-50%); } }
