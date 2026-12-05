@@ -1,4 +1,4 @@
-/* MDS team section (.mds-tmx) - shared by index.html and page-about.html */
+/* MDS team section (.mds-tmx) - used on page-team.html */
 .mds-tmx {
   --h-violet-900: #2B0042;
   --h-gold: #F9D402;
@@ -187,4 +187,38 @@
 }
 @media (max-width: 575.98px) {
   .mds-tmx-card:last-child:nth-child(odd) { width: calc(50% - 6px); }
+}
+
+/* Light variant (Team page): the page banner above is dark, so the section
+   sits on the light brand tint and only the cards stay dark. */
+.mds-tmx.mds-tmx--light {
+  color: #2B0042;
+  background:
+    radial-gradient(50% 60% at 85% 0%, rgba(232, 69, 156, 0.10) 0%, rgba(232, 69, 156, 0) 70%),
+    #F9F3FB;
+}
+.mds-tmx--light .mds-tmx-head h2 { color: #2B0042; }
+.mds-tmx--light .mds-tmx-intro p { color: #5B4E63; }
+.mds-tmx--light .mds-tmx-eyebrow { color: #3A0057 !important; }
+.mds-tmx--light .mds-tmx-eyebrow::before { background: #E8459C; }
+.mds-tmx--light .mds-tmx-card { box-shadow: 0 20px 44px rgba(43, 0, 66, 0.18); }
+
+/* Team page: 3 on top, 3 below, roomier cards (overrides the 6-across row) */
+@media (min-width: 992px) {
+  .mds-tmx--light .mds-tmx-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 40px;
+    row-gap: 64px;
+    max-width: 1080px;
+    margin: 0 auto;
+  }
+  /* staggered rows: middle card sits higher, outer two drop down */
+  .mds-tmx--light .mds-tmx-card:nth-child(n) { margin-top: 0; }
+  .mds-tmx--light .mds-tmx-card:nth-child(3n + 1),
+  .mds-tmx--light .mds-tmx-card:nth-child(3n) { margin-top: 44px; }
+  .mds-tmx--light .mds-tmx-card { padding: 10px 10px 0; }
+  .mds-tmx--light .mds-tmx-meta { padding: 18px 14px 24px; gap: 14px; }
+  .mds-tmx--light .mds-tmx-meta h3 { font-size: 21px; }
+  .mds-tmx--light .mds-tmx-meta p { font-size: 15px; }
+  .mds-tmx--light .mds-tmx-link { flex-basis: 36px; width: 36px; height: 36px; font-size: 15px; }
 }

@@ -35,7 +35,6 @@
 <link href="css/style.css" rel="stylesheet">
 <link href="css/mds-custom.css?v=20261205g" rel="stylesheet">
 <link href="css/mds-home.css?v=20261205i" rel="stylesheet">
-<link href="css/mds-team.css?v=20261205b" rel="stylesheet">
 <link href="css/mds-blog.css?v=20261130b" rel="stylesheet">
 
 <!-- Favicon -->
@@ -190,7 +189,12 @@
             <nav class="nav main-menu" aria-label="Main">
               <ul class="navigation">
                 <li class="current"><a href="index.html">Home</a></li>
-                <li><a href="page-about.html">About</a></li>
+                <li class="dropdown"><a href="page-about.html">About</a>
+                  <ul>
+                    <li><a href="page-about.html">About Us</a></li>
+                    <li><a href="page-team.html">Meet Our Team</a></li>
+                  </ul>
+                </li>
                 <li class="dropdown"><a href="page-services.html">Services</a>
                   <ul>
                     <li><a href="page-services.html">All Services</a></li>
@@ -580,78 +584,6 @@
       </section>
       <!-- testimonials-area-end -->
 
-      <!-- team-area-start -->
-      <section class="mds-tmx" aria-labelledby="tmx-heading">
-        <div class="container">
-          <div class="mds-tmx-head">
-            <div>
-              <span class="mds-tmx-eyebrow">Our team</span>
-              <h2 id="tmx-heading">Meet the people<br> behind Manidhi</h2>
-            </div>
-            <div class="mds-tmx-intro">
-              <p>A small, hands-on team led by our founder &mdash; strategy, ads, content and video, working together on every account.</p>
-              <a class="mds-tmx-more" href="page-team.html">Meet the full team <i class="fal fa-arrow-right" aria-hidden="true"></i></a>
-            </div>
-          </div>
-          <div class="mds-tmx-grid">
-            <article class="mds-tmx-card">
-              <div class="mds-tmx-photo">
-                <img src="images/mds/team-cut-raji.webp" width="560" height="696" alt="Rajeswari Kumaravel (Raji), Founder &amp; Digital Marketing Strategist" loading="lazy">
-              </div>
-              <div class="mds-tmx-meta">
-                <div><h3>Rajeswari Kumaravel</h3><p>Founder &amp; Digital Marketing Strategist</p></div>
-                <a class="mds-tmx-link" href="https://www.linkedin.com/in/manidhidigitalmarketingagency" target="_blank" rel="noopener" aria-label="Rajeswari Kumaravel (Raji) on LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
-              </div>
-            </article>
-            <article class="mds-tmx-card">
-              <div class="mds-tmx-photo">
-                <img src="images/mds/team-cut-keerthana.webp" width="560" height="686" alt="Keerthana, Sales Executive" loading="lazy">
-              </div>
-              <div class="mds-tmx-meta">
-                <div><h3>Keerthana</h3><p>Sales Executive</p></div>
-                <a class="mds-tmx-link" href="https://www.linkedin.com/in/keerthana-balakrishnan-2b0a762b3" target="_blank" rel="noopener" aria-label="Keerthana on LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
-              </div>
-            </article>
-            <article class="mds-tmx-card">
-              <div class="mds-tmx-photo">
-                <img src="images/mds/team-cut-iswarya.webp" width="560" height="661" alt="Iswarya P, Digital Marketing Executive" loading="lazy">
-              </div>
-              <div class="mds-tmx-meta">
-                <div><h3>Iswarya P</h3><p>Digital Marketing Executive</p></div>
-                <a class="mds-tmx-link" href="https://www.linkedin.com/in/iswarya97" target="_blank" rel="noopener" aria-label="Iswarya P on LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
-              </div>
-            </article>
-            <article class="mds-tmx-card">
-              <div class="mds-tmx-photo">
-                <img src="images/mds/team-cut-suganthi.webp" width="560" height="680" alt="Suganthi M, Team Member" loading="lazy">
-              </div>
-              <div class="mds-tmx-meta">
-                <div><h3>Suganthi M</h3><p>Team Member</p></div>
-                <a class="mds-tmx-link" href="page-team.html" aria-label="More about Suganthi M"><i class="fal fa-arrow-up-right" aria-hidden="true"></i></a>
-              </div>
-            </article>
-            <article class="mds-tmx-card">
-              <div class="mds-tmx-photo">
-                <img src="images/mds/team-cut-barani.webp" width="560" height="667" alt="Barani Gowthaman, Video Editor" loading="lazy">
-              </div>
-              <div class="mds-tmx-meta">
-                <div><h3>Barani Gowthaman</h3><p>Video Editor</p></div>
-                <a class="mds-tmx-link" href="page-team.html" aria-label="More about Barani Gowthaman"><i class="fal fa-arrow-up-right" aria-hidden="true"></i></a>
-              </div>
-            </article>
-            <article class="mds-tmx-card">
-              <div class="mds-tmx-photo">
-                <img src="images/mds/team-cut-kabilan.webp" width="560" height="535" alt="Kabilan, Full Stack Developer" loading="lazy">
-              </div>
-              <div class="mds-tmx-meta">
-                <div><h3>Kabilan</h3><p>Full Stack Developer</p></div>
-                <a class="mds-tmx-link" href="page-team.html" aria-label="More about Kabilan"><i class="fal fa-arrow-up-right" aria-hidden="true"></i></a>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-      <!-- team-area-end -->
 
       <!-- recognition-area-start (photos shared with the About page) -->
       <section class="mds-rec" aria-labelledby="rec-heading">
@@ -806,6 +738,7 @@
               <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="page-about.html">About</a></li>
+                <li><a href="page-team.html">Meet Our Team</a></li>
                 <li><a href="page-services.html">Services</a></li>
                 <li><a href="page-industries.html">Industries</a></li>
                 <li><a href="blog.html">Blog</a></li>

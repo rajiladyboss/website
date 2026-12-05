@@ -35,6 +35,7 @@
 <link href="css/bootstrap.min.css" rel="stylesheet">
 <link href="css/style.css" rel="stylesheet">
 <link href="css/mds-custom.css?v=20261205g" rel="stylesheet">
+<link href="css/mds-team.css?v=20261205d" rel="stylesheet">
 
 <!-- Favicon -->
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -104,7 +105,12 @@
             <nav class="nav main-menu" aria-label="Main">
               <ul class="navigation ms-auto">
                 <li><a href="index.html">Home</a></li>
-                <li class="current"><a href="page-about.html">About</a></li>
+                <li class="current dropdown"><a href="page-about.html">About</a>
+                  <ul>
+                    <li><a href="page-about.html">About Us</a></li>
+                    <li><a href="page-team.html">Meet Our Team</a></li>
+                  </ul>
+                </li>
                 <li class="dropdown"><a href="page-services.html">Services</a>
                   <ul>
                     <li><a href="page-services.html">All Services</a></li>
@@ -257,99 +263,74 @@
   </section>
   <!-- End Page Title -->
 
-  <!--
-    HIDDEN PAGE – not linked from the nav, footer or sitemap, and set to noindex.
-    Publish only after each member approves + professional photos (same background) are supplied.
-    Do NOT publish personal phone numbers or emails.
-    To publish: replace the initials placeholders with photos (images/mds/team-*.jpg), remove the robots noindex
-    meta tag, add the page to the nav/footer and sitemap.xml.
-  -->
-  <section class="mds-section pt-120 pb-100">
+  <!-- Our team (same design as the homepage team section, css/mds-team.css) -->
+  <section class="mds-tmx mds-tmx--light" aria-labelledby="team-heading">
     <div class="container">
-      <div class="row justify-content-center mb-50">
-        <div class="col-xl-8 text-center">
-          <div class="ks-section-title-wrap text-center"><span class="ks-section-subtitle">our team</span><h2 class="ks-section-title">The People Behind MDS</h2></div>
-          <p class="mds-lead mt-3">A small, hands-on team that plans, creates and manages your marketing.</p>
+      <div class="mds-tmx-head">
+        <div>
+          <span class="mds-tmx-eyebrow">Our team</span>
+          <h2 id="team-heading">The people behind<br> your marketing</h2>
+        </div>
+        <div class="mds-tmx-intro">
+          <p>A small, hands-on team led by our founder &mdash; strategy, ads, content and video, working together on every account.</p>
         </div>
       </div>
-      <div class="row g-4">
-        <div class="col-xl-3 col-lg-4 col-md-6">
-          
-          <article class="mds-team-card h-100">
-            <div class="mds-team-card__photo mds-team-card__photo--img"><img width="800" height="1000" src="images/mds/founder-raji.jpg" alt="Rajeswari Kumaravel (Raji), Founder &amp; Digital Marketing Strategist" loading="lazy"></div>
-            <div class="mds-team-card__body">
-              <h2>Rajeswari Kumaravel (Raji)</h2>
-              <p class="mds-team-card__role">Founder & Digital Marketing Strategist</p>
-              <p>Founder of Manidhi Digital Solutions with 9+ years of HR experience and a focus on practical digital marketing, lead generation and business growth.</p>
-              <ul class="mds-tags mds-tags--small" aria-label="Skills"><li>Digital marketing strategy</li><li>Meta Ads</li><li>Lead generation</li><li>Content strategy</li><li>Business consulting & coaching</li></ul>
-              <a class="mds-team-card__li" href="https://www.linkedin.com/in/manidhidigitalmarketingagency" target="_blank" rel="noopener" aria-label="Rajeswari Kumaravel (Raji) on LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i> LinkedIn</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-xl-3 col-lg-4 col-md-6">
-          <!-- CONFIRM designation vs bio with client (bio describes coordination, title says Sales Executive) -->
-          <article class="mds-team-card h-100">
-            <div class="mds-team-card__photo mds-team-card__photo--img"><img width="640" height="800" src="images/mds/team-keerthana.jpg" alt="Keerthana, Sales Executive" loading="lazy"></div>
-            <div class="mds-team-card__body">
-              <h2>Keerthana</h2>
-              <p class="mds-team-card__role">Sales Executive</p>
-              <p>Coordinates project tasks, timelines and communication to help the team deliver client work in an organized way.</p>
-              <ul class="mds-tags mds-tags--small" aria-label="Skills"><li>Project coordination</li><li>Task tracking</li><li>Team communication</li><li>Deadline management</li></ul>
-              <a class="mds-team-card__li" href="https://www.linkedin.com/in/keerthana-balakrishnan-2b0a762b3" target="_blank" rel="noopener" aria-label="Keerthana on LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i> LinkedIn</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-xl-3 col-lg-4 col-md-6">
-          
-          <article class="mds-team-card h-100">
-            <div class="mds-team-card__photo mds-team-card__photo--img"><img width="640" height="800" src="images/mds/team-iswarya.jpg" alt="Iswarya P, Digital Marketing Executive" loading="lazy"></div>
-            <div class="mds-team-card__body">
-              <h2>Iswarya P</h2>
-              <p class="mds-team-card__role">Digital Marketing Executive</p>
-              <p>Creative Digital Marketing Executive skilled in developing targeted marketing strategies and enhancing customer engagement. Experienced in social media management, content creation and campaign execution.</p>
-              <ul class="mds-tags mds-tags--small" aria-label="Skills"><li>Campaign management</li><li>Social media handling</li><li>Script writing</li><li>Poster editing</li><li>Audience targeting</li></ul>
-              <a class="mds-team-card__li" href="https://www.linkedin.com/in/iswarya97" target="_blank" rel="noopener" aria-label="Iswarya P on LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i> LinkedIn</a>
-            </div>
-          </article>
-        </div>
-        <div class="col-xl-3 col-lg-4 col-md-6">
-
-          <article class="mds-team-card h-100">
-            <div class="mds-team-card__photo mds-team-card__photo--img"><img width="640" height="800" src="images/mds/team-suganthi.jpg" alt="Suganthi M, Team Member" loading="lazy"></div>
-            <div class="mds-team-card__body">
-              <h2>Suganthi M</h2>
-              <p class="mds-team-card__role">Team Member</p>
-
-            </div>
-          </article>
-        </div>
-        <div class="col-xl-3 col-lg-4 col-md-6">
-
-          <article class="mds-team-card h-100">
-            <div class="mds-team-card__photo mds-team-card__photo--img"><img width="640" height="800" src="images/mds/team-barani.jpg" alt="Barani Gowthaman, Video Editor" loading="lazy"></div>
-            <div class="mds-team-card__body">
-              <h2>Barani Gowthaman</h2>
-              <p class="mds-team-card__role">Video Editor</p>
-              <p>Edits video content for digital platforms based on the agreed brief, format and delivery schedule.</p>
-              <ul class="mds-tags mds-tags--small" aria-label="Skills"><li>Video editing</li><li>Short-form video production</li><li>Social media video formatting</li></ul>
-              
-            </div>
-          </article>
-        </div>
-        <div class="col-xl-3 col-lg-4 col-md-6">
-          <article class="mds-team-card h-100">
-            <div class="mds-team-card__photo mds-team-card__photo--img"><img width="640" height="800" src="images/mds/team-kabilan.jpg" alt="Kabilan, Full Stack Developer" loading="lazy"></div>
-            <div class="mds-team-card__body">
-              <h2>Kabilan</h2>
-              <p class="mds-team-card__role">Full Stack Developer</p>
-              <p>Builds the websites, landing pages, online stores and web apps behind our clients' campaigns &mdash; fast, mobile-friendly and ready to capture enquiries.</p>
-              <ul class="mds-tags mds-tags--small" aria-label="Skills"><li>React &amp; Next.js</li><li>WordPress &amp; Elementor</li><li>WooCommerce &amp; Shopify</li><li>Headless CMS</li><li>Landing pages</li></ul>
-            </div>
-          </article>
-        </div>
+      <div class="mds-tmx-grid">
+        <article class="mds-tmx-card">
+          <div class="mds-tmx-photo">
+            <img src="images/mds/team-cut-raji.webp" width="560" height="696" alt="Rajeswari Kumaravel (Raji), Founder &amp; Digital Marketing Strategist" loading="lazy">
+          </div>
+          <div class="mds-tmx-meta">
+            <div><h3>Rajeswari Kumaravel</h3><p>Founder &amp; Digital Marketing Strategist</p></div>
+            <a class="mds-tmx-link" href="https://www.linkedin.com/in/manidhidigitalmarketingagency" target="_blank" rel="noopener" aria-label="Rajeswari Kumaravel (Raji) on LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+          </div>
+        </article>
+        <article class="mds-tmx-card">
+          <div class="mds-tmx-photo">
+            <img src="images/mds/team-cut-keerthana.webp" width="560" height="686" alt="Keerthana, Sales Executive" loading="lazy">
+          </div>
+          <div class="mds-tmx-meta">
+            <div><h3>Keerthana</h3><p>Sales Executive</p></div>
+            <a class="mds-tmx-link" href="https://www.linkedin.com/in/keerthana-balakrishnan-2b0a762b3" target="_blank" rel="noopener" aria-label="Keerthana on LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+          </div>
+        </article>
+        <article class="mds-tmx-card">
+          <div class="mds-tmx-photo">
+            <img src="images/mds/team-cut-iswarya.webp" width="560" height="661" alt="Iswarya P, Digital Marketing Executive" loading="lazy">
+          </div>
+          <div class="mds-tmx-meta">
+            <div><h3>Iswarya P</h3><p>Digital Marketing Executive</p></div>
+            <a class="mds-tmx-link" href="https://www.linkedin.com/in/iswarya97" target="_blank" rel="noopener" aria-label="Iswarya P on LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+          </div>
+        </article>
+        <article class="mds-tmx-card">
+          <div class="mds-tmx-photo">
+            <img src="images/mds/team-cut-suganthi.webp" width="560" height="680" alt="Suganthi M, Team Member" loading="lazy">
+          </div>
+          <div class="mds-tmx-meta">
+            <div><h3>Suganthi M</h3><p>Team Member</p></div>
+          </div>
+        </article>
+        <article class="mds-tmx-card">
+          <div class="mds-tmx-photo">
+            <img src="images/mds/team-cut-barani.webp" width="560" height="667" alt="Barani Gowthaman, Video Editor" loading="lazy">
+          </div>
+          <div class="mds-tmx-meta">
+            <div><h3>Barani Gowthaman</h3><p>Video Editor</p></div>
+          </div>
+        </article>
+        <article class="mds-tmx-card">
+          <div class="mds-tmx-photo">
+            <img src="images/mds/team-cut-kabilan.webp" width="560" height="535" alt="Kabilan, Full Stack Developer" loading="lazy">
+          </div>
+          <div class="mds-tmx-meta">
+            <div><h3>Kabilan</h3><p>Full Stack Developer</p></div>
+          </div>
+        </article>
       </div>
     </div>
   </section>
+
 
   <!-- cta-area-start -->
   <div class="ks-cta-area ks-mlr z-index-1 gradient-bg">
@@ -403,6 +384,7 @@
               <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="page-about.html">About</a></li>
+                <li><a href="page-team.html">Meet Our Team</a></li>
                 <li><a href="page-services.html">Services</a></li>
                 <li><a href="page-industries.html">Industries</a></li>
                 <li><a href="blog.html">Blog</a></li>
