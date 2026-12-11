@@ -1275,7 +1275,7 @@
 /* ---------- Video testimonials (Wistia, js/mds-video.js) ---------------------- */
 .mds-vt-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 22px;
   align-items: stretch;
 }
@@ -1571,3 +1571,6 @@
 @media (max-width: 575.98px) {
   .mds-work-stats li { padding: 18px 16px; border-radius: 16px; }
 }
+
+/* Hero stat counters: fixed-width digits so the number does not wobble while counting */
+.mds-hx-stats .purecounter { font: inherit; color: inherit; font-variant-numeric: tabular-nums; }
