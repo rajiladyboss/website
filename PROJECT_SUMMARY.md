@@ -17,7 +17,7 @@ Static HTML site built from a ThemeForest digital-marketing template and fully r
 - **Forms:** `class="mds-form"` + `js/mds-forms.js` (Web3Forms; the access key is still a placeholder).
 - **Page scripts:** `js/mds-quote.js` (quote page package pre-select), `js/mds-share.js` (blog share links).
 - **Shared markup:** the header, footer, WhatsApp button and scroll-to-top button are identical on every page. Reference copies are in `partials/`.
-- **SEO:** every page has a unique title and description, canonical, Open Graph and Twitter tags, and commented GA4/Meta Pixel blocks. The domain placeholder is `https://www.YOURDOMAIN.com`.
+- **SEO:** every page has a unique title and description, canonical, Open Graph and Twitter tags, a live Meta Pixel and a commented GA4 block. The domain placeholder is `https://www.YOURDOMAIN.com`.
 
 ## Public pages (22, all in `sitemap.xml`)
 

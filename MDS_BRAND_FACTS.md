@@ -174,7 +174,7 @@ The template's `page-service-details.html` was deleted. Image slots still waitin
 - **Domain placeholder:** `https://www.YOURDOMAIN.com` is used in canonical tags, Open Graph tags, JSON-LD, share links, `sitemap.xml` and `robots.txt`. Find-and-replace it once the domain is known.
 - **Titles and descriptions:** each page has a unique `<title>` (about 50–60 characters) and meta description (about 140–155 characters).
 - **New public pages:** add them to `sitemap.xml`. Hidden pages get `<meta name="robots" content="noindex, nofollow">`.
-- **Analytics:** the GA4 and Meta Pixel snippets are commented out in every `<head>`. Enable them only after updating the Privacy Policy.
+- **Analytics:** the Meta Pixel (ID 455316720709864) is live in every `<head>`. The GA4 snippet is still commented out; enable it only after updating the Privacy Policy.
 - **Structured data:**
   - `index.html`: ProfessionalService
   - `page-faq.html`: FAQPage. Keep the JSON-LD identical to the visible Q&As when editing.

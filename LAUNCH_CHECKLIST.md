@@ -41,7 +41,7 @@ Everything still needed before the site goes live. Tick items off as they are co
 - [ ] **Hosting:** choose a host. Static hosting is enough (Netlify, Cloudflare Pages, GitHub Pages, or cPanel/Apache shared hosting). `.htaccess` only works on Apache; on other hosts, set `page-404.html` as the 404 page in the host settings.
 - [ ] **Domain email** (e.g. hello@yourdomain): once set up, replace `manidhidigitalsolutions@gmail.com` site-wide, in the Privacy Policy and Terms, and in `MDS_BRAND_FACTS.md`.
 - [ ] **Google Analytics 4:** create a property and paste the `G-XXXXXXX` ID into the commented GA4 block in every page `<head>`, then uncomment it.
-- [ ] **Meta Pixel:** paste the Pixel ID into the commented Meta Pixel block and uncomment it. **Update the Privacy Policy** (Cookies section) and consider a cookie notice.
+- [x] **Meta Pixel:** live on all pages (Pixel ID 455316720709864, PageView), Privacy Policy section 6 updated. After deploy, confirm in Meta Pixel Helper and Events Manager → Test Events. Consider a cookie notice.
 - [ ] **Google Search Console:** verify the domain and submit `sitemap.xml`.
 - [ ] **Google Business Profile:** add the profile link to the footer, the contact page and the `sameAs` list in the home page JSON-LD.
 - [ ] Check that the WhatsApp number (+91 90801 98927) is a WhatsApp Business account with greeting and away messages.
